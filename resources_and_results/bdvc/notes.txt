@@ -1,0 +1,6 @@
+Others: 858
+Scopus: 1431
+
+Duplicates: 161
+Unique: 2128
+

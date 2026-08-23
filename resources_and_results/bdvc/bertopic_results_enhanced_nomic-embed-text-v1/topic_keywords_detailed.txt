@@ -1,0 +1,76 @@
+ENHANCED TOPIC MODELING RESULTS
+================================================================================
+Corpus: 2123 papers
+Topics: 2
+Parameters: eom clustering, min_size=15
+================================================================================
+
+
+TOPIC 0 (1981 papers, 93.3%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. provide                        (score: 0.0310)
+   2. energy                         (score: 0.0276)
+   3. well                           (score: 0.0270)
+   4. other                          (score: 0.0262)
+   5. potential                      (score: 0.0253)
+   6. life cycle                     (score: 0.0252)
+   7. many                           (score: 0.0240)
+   8. one                            (score: 0.0240)
+   9. data management                (score: 0.0231)
+  10. within                         (score: 0.0226)
+
+Representative Papers:
+  • [1.000] MLK Smart Corridor: An Urban Testbed for Smart City Applications...
+  • [1.000] The Application of the Big Data Algorithm for Pipeline Lifetime Analysis...
+  • [1.000] Data Processing Tools for Graph Data Modelling Big Data Analytics...
+  • [1.000] An Open-framework Big Data Analytic Platform Applied to Timeseries Sensor Data...
+  • [1.000] Managing Big Data Stream Pipelines Using Graphical Service Mesh Tools...
+
+
+TOPIC 1 (97 papers, 4.6%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. farming                        (score: 0.1030)
+   2. farm                           (score: 0.0664)
+   3. crop                           (score: 0.0475)
+   4. other                          (score: 0.0464)
+   5. climate                        (score: 0.0455)
+   6. well                           (score: 0.0412)
+   7. sensors                        (score: 0.0377)
+   8. india                          (score: 0.0348)
+   9. potential                      (score: 0.0345)
+  10. among                          (score: 0.0345)
+
+Representative Papers:
+  • [0.308] Circular Economy Technology Management Practices in Agri-Value Chains Using the Natural Resource-Bas...
+  • [0.299] Towards Continuous Plant Bioimpedance Fitting and Parameter Estimation...
+  • [0.408] The Role of Digital Technology in the Formation of Agri-Food Clusters...
+  • [0.306] Data lifecycle management in precision agriculture supported by information and communication techno...
+  • [0.396] A DF-LCA Modeling and Evaluation Case Study on an Agricultural Pests and Diseases Knowledge Graph Ba...
+
+
+TOPIC 2 (45 papers, 2.1%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. contain                        (score: 0.4358)
+   2. conference                     (score: 0.3587)
+   3. papers special                 (score: 0.2835)
+   4. special focus                  (score: 0.2820)
+   5. fashion                        (score: 0.1390)
+   6. education                      (score: 0.1009)
+   7. lean                           (score: 0.0948)
+   8. information systems            (score: 0.0918)
+   9. public sector                  (score: 0.0704)
+  10. agent                          (score: 0.0700)
+
+Representative Papers:
+  • [0.215] 12th International Conference Enterprise Engineering Working Conference, EEWC 2022...
+  • [0.171] AIP Conference Proceedings...
+  • [0.256] Proceedings of the International Conference on Industrial Engineering and Operations Management Bang...
+  • [0.152] 7th European Conference on Service-Oriented and Cloud Computing, ESOCC 2018...
+  • [0.138] 5th International Conference on 3D Imaging Technologies-Multidimensional Signal Processing and Deep ...
+

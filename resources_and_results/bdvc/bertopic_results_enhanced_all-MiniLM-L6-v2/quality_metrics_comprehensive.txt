@@ -1,0 +1,51 @@
+COMPREHENSIVE QUALITY EVALUATION
+================================================================================
+
+CORPUS STATISTICS
+--------------------------------------------------------------------------------
+Total papers: 2123
+Topics discovered: 2
+Outliers: 0 (0.0%)
+
+QUALITY METRICS
+--------------------------------------------------------------------------------
+Metric                         Value           Quality              Target
+--------------------------------------------------------------------------------
+Coherence                      1.0000          EXCELLENT            >0.5
+Topic Diversity                0.9000          EXCELLENT            >0.7
+Silhouette Score               0.0087          NEEDS IMPROVEMENT    >0.3
+Coverage (1-outliers)          1.0000          EXCELLENT            >0.85
+Balance (1/(1+CV))             0.4414          ACCEPTABLE           CV<1.0
+Inter-topic Distance           0.3927          GOOD                 >0.25
+
+================================================================================
+INTERPRETATION GUIDE
+================================================================================
+EXCELLENT: All primary metrics in excellent range
+GOOD: Most metrics good, minor improvements possible
+ACCEPTABLE: Functional but could benefit from tuning
+NEEDS IMPROVEMENT: Consider adjusting parameters
+
+================================================================================
+OVERALL ASSESSMENT
+================================================================================
+Overall Quality Score: 8.03/10
+
+✅ EXCELLENT: Publication-ready results
+
+📊 Adaptive Parameters (for 2123 papers):
+   - Min topic size: 15
+   - UMAP neighbors: 30
+   - UMAP components: 3
+   - Max features: 1000
+   - Cluster method: eom
+   - N-gram range: (1, 2)
+
+
+📊 First pass complete:
+   - Topics found: 2
+   - Outliers: 0.0%
+
+✅ Training complete:
+   - Final topics: 2
+   - Final outliers: 0.0%

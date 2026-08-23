@@ -1,0 +1,90 @@
+Topic,Words,Frequency,Timestamp,Name
+0,"bitcoin, centralization, mining, reward, trend",1,2014.989,0_supply_supply chain_financial_food
+0,"bitcoin, attention, name, lifecycle, new technology",5,2015.917,0_supply_supply chain_financial_food
+1,"network security, statistical, linear, conceptual framework, message",2,2015.917,1_iot_smart cities_internet things_urban
+5,"states, registration, land, errors, 50",1,2015.917,5_land_registration_property_estate
+0,"bitcoin, financial, tax, supply, currency",43,2016.833,0_supply_supply chain_financial_food
+1,"iot, smart cities, personal data, personal, subjects",14,2016.833,1_iot_smart cities_internet things_urban
+2,"health, financing, decisions, medical, industrial",3,2016.833,2_health_medical_covid_covid 19
+3,"energy, grid, assessment, trading, payment",3,2016.833,3_energy_trading_carbon_grid
+4,"voting, confidence, electronic, voting systems, machines",1,2016.833,4_voting_voting systems_electronic_democ...
+-1,"program, china, points, collaboration, contains",6,2017.75,-1_disaster_big data_emergency_platform
+0,"financial, bitcoin, supply, sector, cryptocurrency",89,2017.75,0_supply_supply chain_financial_food
+1,"iot, smart cities, internet things, things iot, iot devices",68,2017.75,1_iot_smart cities_internet things_urban
+2,"health, medical, electronic, care, disease",15,2017.75,2_health_medical_covid_covid 19
+3,"energy, trading, p2p, electricity, market",12,2017.75,3_energy_trading_carbon_grid
+4,"voting, voting systems, electronic, having, platform",5,2017.75,4_voting_voting systems_electronic_democ...
+5,"land, property, registration, ownership, india",3,2017.75,5_land_registration_property_estate
+6,"waste, waste management, recycling, laws, disposal",1,2017.75,6_waste_waste management_recycling_water
+8,"video, surveillance, credibility, settings, evidence",3,2017.75,8_video_surveillance_recognition_image
+-1,"uae, disaster, strategy, bc, modeling",6,2018.667,-1_disaster_big data_emergency_platform
+0,"financial, supply, supply chain, cryptocurrency, bitcoin",228,2018.667,0_supply_supply chain_financial_food
+1,"iot, smart cities, internet things, things iot, iot devices",136,2018.667,1_iot_smart cities_internet things_urban
+2,"medical, health, care, health care, covid",18,2018.667,2_health_medical_covid_covid 19
+3,"energy, trading, grid, electricity, renewable",23,2018.667,3_energy_trading_carbon_grid
+4,"voting, electronic, voting systems, democratic, methodologies",7,2018.667,4_voting_voting systems_electronic_democ...
+5,"land, estate, real estate, registration, property",5,2018.667,5_land_registration_property_estate
+6,"waste, waste management, water, recycling, disposal",6,2018.667,6_waste_waste management_recycling_water
+8,"video, across different, domains, surveillance, describe",2,2018.667,8_video_surveillance_recognition_image
+-1,"disaster, inspection, iot, big data, maintenance",12,2019.583,-1_disaster_big data_emergency_platform
+0,"financial, supply, supply chain, governance, cryptocurrency",231,2019.583,0_supply_supply chain_financial_food
+1,"iot, smart cities, internet things, things iot, iot devices",194,2019.583,1_iot_smart cities_internet things_urban
+2,"health, de, medical, covid, covid 19",38,2019.583,2_health_medical_covid_covid 19
+3,"energy, trading, carbon, electricity, grid",33,2019.583,3_energy_trading_carbon_grid
+4,"voting, voting systems, electronic, political, democratic",12,2019.583,4_voting_voting systems_electronic_democ...
+5,"land, registration, estate, real estate, property",18,2019.583,5_land_registration_property_estate
+6,"waste, water, waste management, proper, amount",5,2019.583,6_waste_waste management_recycling_water
+7,"drones, uav, uavs, military, aerial",3,2019.583,7_uavs_drones_uav_aerial
+8,"surveillance, video, image, recognition, images",6,2019.583,8_video_surveillance_recognition_image
+-1,"oil, gas, big data, platform, flexible",16,2020.5,-1_disaster_big data_emergency_platform
+0,"supply, financial, supply chain, food, cryptocurrency",305,2020.5,0_supply_supply chain_financial_food
+1,"iot, smart cities, internet things, iot devices, things iot",209,2020.5,1_iot_smart cities_internet things_urban
+2,"covid, health, covid 19, 19, medical",71,2020.5,2_health_medical_covid_covid 19
+3,"energy, trading, renewable, electricity, renewable energy",43,2020.5,3_energy_trading_carbon_grid
+4,"voting, voting systems, electronic, democratic, online",18,2020.5,4_voting_voting systems_electronic_democ...
+5,"land, registration, property, estate, real estate",16,2020.5,5_land_registration_property_estate
+6,"waste, waste management, recycling, dlt, disposal",7,2020.5,6_waste_waste management_recycling_water
+7,"drones, uavs, uav, aerial, unmanned",13,2020.5,7_uavs_drones_uav_aerial
+8,"video, surveillance, evidence, attacks, image",3,2020.5,8_video_surveillance_recognition_image
+-1,"emergency, allocation, platform, governance, blockchain platform",12,2021.417,-1_disaster_big data_emergency_platform
+0,"supply, supply chain, financial, food, cryptocurrency",367,2021.417,0_supply_supply chain_financial_food
+1,"iot, smart cities, internet things, things iot, iot devices",255,2021.417,1_iot_smart cities_internet things_urban
+2,"health, covid, medical, covid 19, 19",74,2021.417,2_health_medical_covid_covid 19
+3,"energy, trading, carbon, grid, electricity",53,2021.417,3_energy_trading_carbon_grid
+4,"voting, voting systems, electronic, democratic, country",20,2021.417,4_voting_voting systems_electronic_democ...
+5,"land, registration, estate, real estate, property",16,2021.417,5_land_registration_property_estate
+6,"waste, water, waste management, recycling, million",12,2021.417,6_waste_waste management_recycling_water
+7,"uav, uavs, drones, aerial, unmanned",7,2021.417,7_uavs_drones_uav_aerial
+8,"video, surveillance, recognition, verification, images",4,2021.417,8_video_surveillance_recognition_image
+-1,"insurance, disaster, space, opinion, platform",28,2022.333,-1_disaster_big data_emergency_platform
+0,"supply, supply chain, financial, food, cryptocurrency",411,2022.333,0_supply_supply chain_financial_food
+1,"iot, smart cities, internet things, urban, things iot",275,2022.333,1_iot_smart cities_internet things_urban
+2,"health, medical, covid, covid 19, 19",72,2022.333,2_health_medical_covid_covid 19
+3,"energy, trading, carbon, renewable, electricity",45,2022.333,3_energy_trading_carbon_grid
+4,"voting, voting systems, electronic, democratic, participation",27,2022.333,4_voting_voting systems_electronic_democ...
+5,"land, registration, property, estate, real estate",17,2022.333,5_land_registration_property_estate
+6,"waste, waste management, recycling, environmental, solid",13,2022.333,6_waste_waste management_recycling_water
+7,"uavs, drones, uav, aerial, unmanned aerial",10,2022.333,7_uavs_drones_uav_aerial
+8,"video, surveillance, recognition, image, images",7,2022.333,8_video_surveillance_recognition_image
+-1,"disaster, big data, semantic, web3, water",21,2023.25,-1_disaster_big data_emergency_platform
+0,"supply, supply chain, financial, sector, food",436,2023.25,0_supply_supply chain_financial_food
+1,"iot, smart cities, internet things, urban, ai",286,2023.25,1_iot_smart cities_internet things_urban
+2,"health, medical, covid, 19, covid 19",43,2023.25,2_health_medical_covid_covid 19
+3,"energy, carbon, trading, renewable, emissions",73,2023.25,3_energy_trading_carbon_grid
+4,"voting, voting systems, electronic, online, democratic",18,2023.25,4_voting_voting systems_electronic_democ...
+5,"land, estate, real estate, property, registration",11,2023.25,5_land_registration_property_estate
+6,"waste, waste management, recycling, disposal, water",11,2023.25,6_waste_waste management_recycling_water
+7,"uavs, uav, drones, aerial, unmanned",8,2023.25,7_uavs_drones_uav_aerial
+8,"video, biometrics, image, recognition, surveillance",10,2023.25,8_video_surveillance_recognition_image
+-1,"disaster, coordination, emergency, aid, inter",12,2024.167,-1_disaster_big data_emergency_platform
+0,"supply, financial, supply chain, governance, innovation",382,2024.167,0_supply_supply chain_financial_food
+1,"iot, smart cities, urban, ai, internet things",253,2024.167,1_iot_smart cities_internet things_urban
+2,"health, medical, care, covid, covid 19",33,2024.167,2_health_medical_covid_covid 19
+3,"energy, carbon, trading, grid, renewable",50,2024.167,3_energy_trading_carbon_grid
+4,"voting, voting systems, electronic, democratic, political",11,2024.167,4_voting_voting systems_electronic_democ...
+5,"land, registration, estate, real estate, ownership",14,2024.167,5_land_registration_property_estate
+6,"waste, waste management, recycling, environmental, iot",15,2024.167,6_waste_waste management_recycling_water
+7,"uavs, uav, drones, aerial, unmanned",6,2024.167,7_uavs_drones_uav_aerial
+8,"video, surveillance, recognition, image, phase",5,2024.167,8_video_surveillance_recognition_image
+0,"positively, actual, perceived, intention, usefulness",1,2025.083,0_supply_supply chain_financial_food
+1,"iot, preserving, quantum, privacy preserving, optimization",2,2025.083,1_iot_smart cities_internet things_urban

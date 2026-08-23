@@ -1,0 +1,99 @@
+ENHANCED TOPIC MODELING RESULTS
+================================================================================
+Corpus: 11329 papers
+Topics: 4
+Parameters: eom clustering, min_size=100
+================================================================================
+
+
+TOPIC 0 (9898 papers, 87.4%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. information                    (score: 0.0241)
+   2. development                    (score: 0.0225)
+   3. analysis                       (score: 0.0220)
+   4. system                         (score: 0.0219)
+   5. which                          (score: 0.0215)
+   6. technology                     (score: 0.0205)
+   7. model                          (score: 0.0199)
+   8. management                     (score: 0.0193)
+   9. urban                          (score: 0.0183)
+  10. time                           (score: 0.0172)
+
+Representative Papers:
+  • [1.000] Differential-Privacy-Based Citizen Privacy Preservation in E-Government Applications...
+  • [1.000] A privacy weaving pipeline for open big data...
+  • [1.000] The Application of Blockchain Technology in E-Government in China...
+  • [1.000] The Internet of Responsibilities - Connecting Human Responsibilities using Big Data and Blockchain...
+  • [1.000] Design of a big data platform system for power grid enterprise decision-making...
+
+
+TOPIC 1 (1045 papers, 9.2%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. health                         (score: 0.0765)
+   2. covid                          (score: 0.0492)
+   3. 19                             (score: 0.0491)
+   4. covid 19                       (score: 0.0487)
+   5. healthcare                     (score: 0.0427)
+   6. medical                        (score: 0.0386)
+   7. pandemic                       (score: 0.0314)
+   8. care                           (score: 0.0280)
+   9. information                    (score: 0.0224)
+  10. analysis                       (score: 0.0200)
+
+Representative Papers:
+  • [0.619] Evaluation of Smart Agitation Prediction and Management for Dementia Care and Novel Universal Villag...
+  • [0.710] The spreading process identification and influential factors analyze of the American opioid crisis b...
+  • [0.115] Application of Dendrobium Compound Preparation in the Health Environment of Big Data Smart City...
+  • [0.713] Spatial Data Mining Assisting Urban Epidemic Surveillance with the Weighted DBSCAN Algorithm...
+  • [0.801] Big Data Application for Long-Term Care Insurance...
+
+
+TOPIC 2 (231 papers, 2.0%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. proceedings                    (score: 0.0622)
+   2. proceedings contain            (score: 0.0620)
+   3. contain                        (score: 0.0587)
+   4. papers                         (score: 0.0586)
+   5. topics                         (score: 0.0562)
+   6. learning                       (score: 0.0543)
+   7. include                        (score: 0.0523)
+   8. system                         (score: 0.0464)
+   9. analysis                       (score: 0.0453)
+  10. conference                     (score: 0.0383)
+
+Representative Papers:
+  • [0.177] Brain data bank (BDB) visualization, analytics and beyond...
+  • [0.271] Proceedings of the 2022 10th International Conference on Information Technology: IoT and Smart City,...
+  • [0.328] Table of contents...
+  • [0.319] 8th International Symposium on Security and Privacy in Social Networks and Big Data, SocialSec 2022...
+  • [0.325] 15th International Conference on Business Excellence, ICBE 2021...
+
+
+TOPIC 3 (129 papers, 1.1%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. tourism                        (score: 0.2882)
+   2. tourist                        (score: 0.0591)
+   3. tourists                       (score: 0.0521)
+   4. development                    (score: 0.0519)
+   5. tourism industry               (score: 0.0425)
+   6. industry                       (score: 0.0386)
+   7. analysis                       (score: 0.0365)
+   8. information                    (score: 0.0330)
+   9. heritage                       (score: 0.0303)
+  10. destination                    (score: 0.0302)
+
+Representative Papers:
+  • [0.094] Exploring Spatial Distribution and Influencing Factors of B&Bs in Beijing-Tianjin-Hebei in the Regio...
+  • [0.136] Research on Protection and Development Strategies of Traditional Architecture and Cultural Heritage ...
+  • [0.164] Research on the Restoration Perception Evaluation of Historical Blocks Along the Inner Mongolia Sect...
+  • [0.123] The Role of Data Fusion in Contemporary Urban Image Design and Communication in the Context of Big D...
+  • [0.113] Protection and Value of DaYing Zhuotong Well Based on Big Data...
+

@@ -1,0 +1,329 @@
+ENHANCED TOPIC MODELING RESULTS
+================================================================================
+Corpus: 11329 papers
+Topics: 14
+Parameters: eom clustering, min_size=50
+================================================================================
+
+
+TOPIC 0 (2907 papers, 25.7%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. traffic                        (score: 0.0481)
+   2. iot                            (score: 0.0368)
+   3. image                          (score: 0.0183)
+   4. water                          (score: 0.0178)
+   5. vehicles                       (score: 0.0163)
+   6. travel                         (score: 0.0162)
+   7. vehicle                        (score: 0.0160)
+   8. mobility                       (score: 0.0157)
+   9. air                            (score: 0.0156)
+  10. transport                      (score: 0.0146)
+
+Representative Papers:
+  • [1.000] Firework: Big Data Sharing and Processing in Collaborative Edge Environment...
+  • [1.000] Visual Big Data Analytics for Traffic Monitoring in Smart City...
+  • [1.000] Impact of Organizational Factors on Big Data Analytics Adoptions in U.S. Public Sector Organizations...
+  • [1.000] Adoption of big data by global chemical industries...
+  • [1.000] Is big data too big for SMEs in Jordan?...
+
+
+TOPIC 1 (1242 papers, 11.0%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. tax                            (score: 0.0276)
+   2. public sector                  (score: 0.0226)
+   3. carbon                         (score: 0.0210)
+   4. privacy                        (score: 0.0210)
+   5. open data                      (score: 0.0205)
+   6. audit                          (score: 0.0202)
+   7. manufacturing                  (score: 0.0196)
+   8. credit                         (score: 0.0194)
+   9. personal                       (score: 0.0193)
+  10. digital economy                (score: 0.0191)
+
+Representative Papers:
+  • [0.524] Digital Transformation and SMART-The Analytics factor...
+  • [0.371] ASP-DAC 2017 keynote speech I-3: Design of society: Beyond digital system design...
+  • [0.435] Representation Learning on Graphs to Identifying Circular Trading in Goods and Services Tax...
+  • [0.446] Data Analysis for Corruption Indications on Procurement of Goods and Services...
+  • [0.453] Big Data Applied to Tax Evasion Detection: A Systematic Review...
+
+
+TOPIC 2 (812 papers, 7.2%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. covid                          (score: 0.0830)
+   2. covid 19                       (score: 0.0826)
+   3. 19                             (score: 0.0824)
+   4. pandemic                       (score: 0.0572)
+   5. social media                   (score: 0.0512)
+   6. sentiment                      (score: 0.0472)
+   7. disaster                       (score: 0.0458)
+   8. opinion                        (score: 0.0445)
+   9. epidemic                       (score: 0.0361)
+  10. 19 pandemic                    (score: 0.0265)
+
+Representative Papers:
+  • [0.161] Employment discrimination analysis of Library and Information Science based on entity recognition...
+  • [0.185] Zooming in and Out Our Society: Discovering Macro/Micro Events from Social Media...
+  • [0.223] Automatic Non-Taxonomic Relation Extraction from Big Data in Smart City...
+  • [0.177] Detecting Security Breaches in Personal Data Protection with Machine Learning...
+  • [0.246] M2ASR: Ambitions and first year progress...
+
+
+TOPIC 3 (522 papers, 4.6%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. medical                        (score: 0.1023)
+   2. care                           (score: 0.0885)
+   3. health care                    (score: 0.0449)
+   4. medicine                       (score: 0.0434)
+   5. disease                        (score: 0.0305)
+   6. treatment                      (score: 0.0304)
+   7. insurance                      (score: 0.0258)
+   8. drug                           (score: 0.0210)
+   9. diagnosis                      (score: 0.0200)
+  10. precision                      (score: 0.0194)
+
+Representative Papers:
+  • [0.189] Smart Phone Application for Tracking Sleep Quality and Peripheral Arterial Tonometry to Detect Sleep...
+  • [0.183] Mobile sensing and network analytics for realizing smart automated systems towards health Internet o...
+  • [0.181] A Sensor-Based Data Analytics for Patient Monitoring in Connected Healthcare Applications...
+  • [0.180] IoT-based vital sign monitoring: A literature review...
+  • [0.179] Development of the Internet of Things sensory technology for ensuring proper indoor air quality in h...
+
+
+TOPIC 4 (455 papers, 4.0%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. privacy                        (score: 0.1124)
+   2. iot                            (score: 0.0578)
+   3. blockchain technology          (score: 0.0542)
+   4. scheme                         (score: 0.0531)
+   5. secure                         (score: 0.0530)
+   6. security privacy               (score: 0.0384)
+   7. preserving                     (score: 0.0342)
+   8. sensitive                      (score: 0.0340)
+   9. attacks                        (score: 0.0307)
+  10. storage                        (score: 0.0282)
+
+Representative Papers:
+  • [0.188] A Blockchain-Based Architecture and Framework for Cybersecure Smart Cities...
+  • [0.439] Privacy and Security of Big Data in AI Systems: A Research and Standards Perspective...
+  • [0.181] The Application of Blockchain Technology in E-Government in China...
+  • [0.157] Post study of Blockchain in smart health environment...
+  • [0.177] Improving Data Security, Interoperability, and Veracity using Blockchain for One Data Governance, Ca...
+
+
+TOPIC 5 (452 papers, 4.0%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. teaching                       (score: 0.2133)
+   2. education                      (score: 0.1772)
+   3. students                       (score: 0.1614)
+   4. universities                   (score: 0.0771)
+   5. sports                         (score: 0.0636)
+   6. educational                    (score: 0.0617)
+   7. teachers                       (score: 0.0553)
+   8. course                         (score: 0.0418)
+   9. school                         (score: 0.0403)
+  10. student                        (score: 0.0394)
+
+Representative Papers:
+  • [0.125] The Application of Big Data Analysis in the Cultivation Path of Undergraduate’ Innovative Undertakin...
+  • [0.129] Credentialling: Educational Pathways in Design...
+  • [0.188] Student Behavior Pattern Mining and Analysis: Towards Smart Campuses...
+  • [0.121] To what extent does virtual learning promote the implementation of responsible management education?...
+  • [0.190] Smart Physical Education: Governance of School Physical Education in the Era of New Generation of In...
+
+
+TOPIC 6 (362 papers, 3.2%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. electricity                    (score: 0.0943)
+   2. grid                           (score: 0.0884)
+   3. electric                       (score: 0.0665)
+   4. load                           (score: 0.0532)
+   5. buildings                      (score: 0.0505)
+   6. energy consumption             (score: 0.0443)
+   7. carbon                         (score: 0.0353)
+   8. electrical                     (score: 0.0291)
+   9. home                           (score: 0.0289)
+  10. storage                        (score: 0.0233)
+
+Representative Papers:
+  • [0.236] Intelligent energy management with IoT framework in smart cities using intelligent analysis: An appl...
+  • [0.231] IoT Solution for Energy Optimization in Industry 4.0: Issues of a Real-life Implementation...
+  • [0.230] Triboelectric based smart ceramic tiles...
+  • [0.229] Recent Advances in Self-powered Sensors Based on Nanogenerators: From Material and Structural Design...
+  • [0.203] Advances in smart cities with system integration and energy digitalization technologies: A state-of-...
+
+
+TOPIC 7 (165 papers, 1.5%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. agricultural                   (score: 0.2226)
+   2. agriculture                    (score: 0.1877)
+   3. food                           (score: 0.1871)
+   4. de                             (score: 0.0433)
+   5. soil                           (score: 0.0338)
+   6. chain                          (score: 0.0337)
+   7. yield                          (score: 0.0319)
+   8. poverty                        (score: 0.0295)
+   9. precision                      (score: 0.0284)
+  10. oil                            (score: 0.0281)
+
+Representative Papers:
+  • [0.146] The power, potential, benefits, and challenges of implementing high-throughput sequencing in food sa...
+  • [0.122] Optimization Of Supply Chains and Marketing in The Agricultural Sector Using Innovative Technologies...
+  • [0.122] Organic fertilizer application in wheat production of China: History, bottleneck, and strategy...
+  • [0.122] Big data, information asymmetry, and food supply chain management for resilience...
+  • [0.175] Disruptions in the food supply chain: A literature review...
+
+
+TOPIC 8 (130 papers, 1.1%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. tourism                        (score: 0.5472)
+   2. destination                    (score: 0.0690)
+   3. hospitality                    (score: 0.0549)
+   4. travel                         (score: 0.0450)
+   5. spot                           (score: 0.0392)
+   6. image                          (score: 0.0333)
+   7. los                            (score: 0.0279)
+   8. de                             (score: 0.0260)
+   9. marketing                      (score: 0.0258)
+  10. cultural                       (score: 0.0238)
+
+Representative Papers:
+  • [0.183] Opinion Mining of Tourism Village in Magelang Based on Google Reviews Data...
+  • [0.134] Using Big Data and Empirical Analysis to Optimize The Decision-Making of Smart City Tourism Logistic...
+  • [0.128] A Novel Route Optimization Method for Feature Extraction of Big Data in Smart Tourism...
+  • [0.131] Big data empowered agility for dynamic, volatile, and time-sensitive service industries: the case of...
+  • [0.197] Weibo users and Academia's foci on tourism safety: Implications from institutional differences and d...
+
+
+TOPIC 9 (123 papers, 1.1%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. land                           (score: 0.1159)
+   2. facilities                     (score: 0.0828)
+   3. spaces                         (score: 0.0820)
+   4. residential                    (score: 0.0650)
+   5. density                        (score: 0.0588)
+   6. prices                         (score: 0.0493)
+   7. park                           (score: 0.0487)
+   8. estate                         (score: 0.0451)
+   9. spatial distribution           (score: 0.0413)
+  10. parks                          (score: 0.0407)
+
+Representative Papers:
+  • [0.203] From parks to plots: Manufactured housing in different contexts...
+  • [0.202] The System Construction of Computer in the Transformation of Old Urban Areas in China in the Future...
+  • [0.200] Rethinking tourism-driven urban transformation and social tourism impact: A scenario from a CEE city...
+  • [0.199] A Study on Revitalization Modes of Public House Based on the Method of "Urban Acupuncture": A Case S...
+  • [0.199] Green Space Cooling Effect and Contribution to Mitigate Heat Island Effect of Surrounding Communitie...
+
+
+TOPIC 10 (95 papers, 0.8%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. bridge                         (score: 0.4036)
+   2. concrete                       (score: 0.1351)
+   3. element                        (score: 0.1329)
+   4. stress                         (score: 0.1276)
+   5. displacement                   (score: 0.1223)
+   6. bearing                        (score: 0.1183)
+   7. surface                        (score: 0.0802)
+   8. damage                         (score: 0.0789)
+   9. ground                         (score: 0.0773)
+  10. isolation                      (score: 0.0715)
+
+Representative Papers:
+  • [0.188] A hybrid clustering process for improving the computational efficiency of automatic analysis stabili...
+  • [0.107] Finite element analysis of passive bevel gear of crusher...
+  • [0.107] Influence of shield tunneling construction on formation and existing tunnel deformation...
+  • [0.102] Design of a scanning frame vertical shaft...
+  • [0.283] Automated operational modal analysis based on dbscan clustering...
+
+
+TOPIC 11 (87 papers, 0.8%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. ethical                        (score: 0.0800)
+   2. public sector                  (score: 0.0782)
+   3. ethics                         (score: 0.0732)
+   4. guidelines                     (score: 0.0560)
+   5. ai technologies                (score: 0.0466)
+   6. responsible                    (score: 0.0443)
+   7. algorithmic                    (score: 0.0346)
+   8. administration                 (score: 0.0307)
+   9. justice                        (score: 0.0295)
+  10. political                      (score: 0.0292)
+
+Representative Papers:
+  • [0.212] Artificial Intelligence Enabled Human Resources Recruitment Functionalities: A Scoping Review...
+  • [0.213] The rise of technological unemployment and its implications on the future macroeconomic landscape...
+  • [0.217] Intelligent human resources for the adoption of artificial intelligence: a systematic literature rev...
+  • [0.214] Unlocking employer insights: Using large language models to explore human-centric aspects in the con...
+  • [0.214] Artificial Intelligence in Tactical Human Resource Management: A Systematic Literature Review...
+
+
+TOPIC 12 (76 papers, 0.7%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. fraud                          (score: 0.1303)
+   2. stock                          (score: 0.1170)
+   3. credit                         (score: 0.0999)
+   4. neural                         (score: 0.0767)
+   5. neural network                 (score: 0.0763)
+   6. card                           (score: 0.0722)
+   7. forecast                       (score: 0.0647)
+   8. prediction model               (score: 0.0577)
+   9. investors                      (score: 0.0498)
+  10. time series                    (score: 0.0483)
+
+Representative Papers:
+  • [0.911] Predictive analytic as a service on tax evasion using feature engineering strategies...
+  • [0.912] Risk Assessment of Financial Markets in the Era of Big Data Based on Eviews Econometric Model...
+  • [0.930] Study on an extreme classification of cost - Sensitive classification algorithm...
+  • [1.000] How can Big Data Enhance Machine Learning Model Performance in Predicting Future Prices? The Case of...
+  • [1.000] Decomposition-Based Backpropagation Neural Network Ensemble Processing Model for Exchange Rate Volat...
+
+
+TOPIC 13 (59 papers, 0.5%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. logistics                      (score: 0.5879)
+   2. chain                          (score: 0.1169)
+   3. supply chain                   (score: 0.1152)
+   4. port                           (score: 0.0862)
+   5. carbon                         (score: 0.0722)
+   6. transport                      (score: 0.0649)
+   7. cross border                   (score: 0.0484)
+   8. border                         (score: 0.0449)
+   9. exchange                       (score: 0.0354)
+  10. uncertain                      (score: 0.0336)
+
+Representative Papers:
+  • [0.423] Minimizing the trade-off between sustainability and cost effective performance by using autonomous v...
+  • [0.353] Data-driven approaches to integrated closed-loop sustainable supply chain design under multi-uncerta...
+  • [0.370] Analysis of backward payment model in traffic service...
+  • [0.937] Robust Optimization of Dual-recovery Remanufacturing Supply Chain Considering Incentive Compatibilit...
+  • [0.941] Quantity calculation of robots based on queuing theory in intelligent warehouse...
+

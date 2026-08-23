@@ -1,0 +1,185 @@
+TOPIC MODELING RESULTS
+================================================================================
+
+Topic 0 (4079 papers)
+--------------------------------------------------------------------------------
+  data: 0.0378
+  smart: 0.0332
+  city: 0.0248
+  big: 0.0240
+  big data: 0.0233
+  cities: 0.0213
+  urban: 0.0194
+  information: 0.0185
+  health: 0.0185
+  smart city: 0.0182
+
+Topic 1 (1457 papers)
+--------------------------------------------------------------------------------
+  data: 0.0546
+  big: 0.0432
+  big data: 0.0421
+  government: 0.0305
+  public: 0.0272
+  digital: 0.0247
+  information: 0.0211
+  development: 0.0180
+  innovation: 0.0167
+  analytics: 0.0165
+
+Topic 2 (565 papers)
+--------------------------------------------------------------------------------
+  security: 0.0708
+  blockchain: 0.0540
+  data: 0.0480
+  privacy: 0.0429
+  smart: 0.0323
+  iot: 0.0287
+  big: 0.0244
+  big data: 0.0239
+  information: 0.0236
+  network: 0.0222
+
+Topic 3 (459 papers)
+--------------------------------------------------------------------------------
+  teaching: 0.1091
+  education: 0.0950
+  students: 0.0846
+  learning: 0.0434
+  universities: 0.0380
+  technology: 0.0356
+  english: 0.0323
+  educational: 0.0323
+  system: 0.0303
+  development: 0.0292
+
+Topic 4 (308 papers)
+--------------------------------------------------------------------------------
+  computing: 0.0617
+  network: 0.0463
+  edge: 0.0462
+  cloud: 0.0456
+  data: 0.0384
+  applications: 0.0356
+  algorithm: 0.0337
+  performance: 0.0324
+  processing: 0.0279
+  iot: 0.0262
+
+Topic 5 (252 papers)
+--------------------------------------------------------------------------------
+  tourism: 0.1487
+  urban: 0.0503
+  spatial: 0.0433
+  development: 0.0356
+  data: 0.0272
+  land: 0.0264
+  big: 0.0231
+  industry: 0.0230
+  areas: 0.0230
+  big data: 0.0228
+
+Topic 6 (234 papers)
+--------------------------------------------------------------------------------
+  image: 0.0879
+  recognition: 0.0638
+  detection: 0.0577
+  video: 0.0567
+  images: 0.0566
+  traffic: 0.0500
+  algorithm: 0.0367
+  feature: 0.0359
+  vehicle: 0.0345
+  accuracy: 0.0305
+
+Topic 7 (97 papers)
+--------------------------------------------------------------------------------
+  bridge: 0.2422
+  response: 0.0643
+  design: 0.0637
+  under: 0.0611
+  structure: 0.0609
+  model: 0.0526
+  construction: 0.0384
+  different: 0.0346
+  test: 0.0339
+  parameters: 0.0339
+
+Topic 8 (74 papers)
+--------------------------------------------------------------------------------
+  ai: 0.2181
+  intelligence: 0.0511
+  public: 0.0500
+  artificial intelligence: 0.0481
+  artificial: 0.0478
+  ethical: 0.0376
+  governance: 0.0355
+  intelligence ai: 0.0345
+  artificial intelligence ai: 0.0338
+  public sector: 0.0328
+
+Topic 9 (56 papers)
+--------------------------------------------------------------------------------
+  logistics: 0.2609
+  development: 0.0550
+  supply: 0.0471
+  chain: 0.0463
+  supply chain: 0.0382
+  ecommerce: 0.0364
+  intelligent: 0.0354
+  industry: 0.0349
+  system: 0.0328
+  transport: 0.0294
+
+Topic 10 (53 papers)
+--------------------------------------------------------------------------------
+  text: 0.0672
+  extraction: 0.0581
+  chinese: 0.0577
+  model: 0.0517
+  semantic: 0.0503
+  language: 0.0488
+  documents: 0.0400
+  english: 0.0383
+  search: 0.0374
+  information: 0.0373
+
+Topic 11 (49 papers)
+--------------------------------------------------------------------------------
+  recommendation: 0.2420
+  users: 0.1067
+  user: 0.0613
+  algorithm: 0.0601
+  collaborative: 0.0511
+  information: 0.0460
+  problem: 0.0350
+  system: 0.0344
+  algorithms: 0.0320
+  trust: 0.0319
+
+Topic 12 (44 papers)
+--------------------------------------------------------------------------------
+  prediction: 0.0908
+  forecasting: 0.0796
+  model: 0.0680
+  neural: 0.0668
+  neural network: 0.0604
+  price: 0.0598
+  economic: 0.0546
+  models: 0.0524
+  network: 0.0432
+  financial: 0.0393
+
+Topic 13 (37 papers)
+--------------------------------------------------------------------------------
+  control: 0.2486
+  algorithm: 0.0907
+  system: 0.0838
+  simulation: 0.0643
+  design: 0.0528
+  speed: 0.0478
+  path: 0.0432
+  performance: 0.0423
+  model: 0.0419
+  electric: 0.0379
+

@@ -1,0 +1,191 @@
+ENHANCED TOPIC MODELING RESULTS
+================================================================================
+Corpus: 6536 papers
+Topics: 8
+Parameters: eom clustering, min_size=30
+================================================================================
+
+
+TOPIC 0 (4379 papers, 67.0%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. supply chain                   (score: 0.0233)
+   2. financial                      (score: 0.0225)
+   3. scheme                         (score: 0.0178)
+   4. food                           (score: 0.0150)
+   5. transaction                    (score: 0.0146)
+   6. mechanism                      (score: 0.0140)
+   7. devices                        (score: 0.0138)
+   8. provides                       (score: 0.0127)
+   9. there                          (score: 0.0126)
+  10. logistics                      (score: 0.0121)
+
+Representative Papers:
+  • [1.000] AgriFusion: An Architecture for IoT and Emerging Technologies Based on a Precision Agriculture Surve...
+  • [1.000] Blockchain-Assisted Reputation Mechanism for Distributed Cloud Storage...
+  • [1.000] A Survey on Integrity Auditing for Data Storage in the Cloud: From Single Copy to Multiple Replicas...
+  • [1.000] LDV: A Lightweight DAG-Based Blockchain for Vehicular Social Networks...
+  • [1.000] B-DSPA: A Blockchain-Based Dynamically Scalable Privacy-Preserving Authentication Scheme in Vehicula...
+
+
+TOPIC 1 (598 papers, 9.1%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. healthcare                     (score: 0.1342)
+   2. medical                        (score: 0.1147)
+   3. health                         (score: 0.0997)
+   4. patient                        (score: 0.0567)
+   5. care                           (score: 0.0437)
+   6. medical data                   (score: 0.0385)
+   7. records                        (score: 0.0378)
+   8. health care                    (score: 0.0251)
+   9. health data                    (score: 0.0245)
+  10. electronic                     (score: 0.0238)
+
+Representative Papers:
+  • [0.465] EMRI: A scalable and secure Blockchain-based IoMT framework for healthcare data transaction...
+  • [0.085] A Secure Framework for Data Sharing in Private Blockchain-Based WBANs...
+  • [0.573] AI-Driven Data Monetization: The Other Face of Data in IoT-Based Smart and Connected Health...
+  • [0.613] MapChain: A Blockchain-Based Verifiable Healthcare Service Management in IoT-Based Big Data Ecosyste...
+  • [0.509] A Proposed Block chain Based Secure Electronic Health Record System...
+
+
+TOPIC 2 (364 papers, 5.6%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. contain                        (score: 0.0897)
+   2. papers                         (score: 0.0854)
+   3. include                        (score: 0.0798)
+   4. detection                      (score: 0.0754)
+   5. conference                     (score: 0.0629)
+   6. prediction                     (score: 0.0421)
+   7. multi                          (score: 0.0408)
+   8. neural                         (score: 0.0406)
+   9. classification                 (score: 0.0403)
+  10. deep learning                  (score: 0.0369)
+
+Representative Papers:
+  • [0.539] 23rd International Conference on Informatics in Economy, IE 2024...
+  • [0.393] How does the digitalization of the SCOR model contribute to the efficiency of supply chain operation...
+  • [0.580] 4th International Scientific Conference on Sustainable Development, ESG 2023...
+  • [0.598] 13th International Conference on Big Data, BigData 2024 Held as Part of the Services Conference Fede...
+  • [0.410] 3rd EAI International Conference on Application of Big Data, Blockchain, and Internet of Things for ...
+
+
+TOPIC 3 (296 papers, 4.5%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. grid                           (score: 0.1051)
+   2. carbon                         (score: 0.0904)
+   3. electricity                    (score: 0.0600)
+   4. trading                        (score: 0.0502)
+   5. smart grid                     (score: 0.0481)
+   6. power grid                     (score: 0.0405)
+   7. renewable                      (score: 0.0370)
+   8. power system                   (score: 0.0342)
+   9. renewable energy               (score: 0.0318)
+  10. demand                         (score: 0.0305)
+
+Representative Papers:
+  • [0.096] Research of Health Index Evaluation Method for Multi-energy station system Based on Heterogeneous Da...
+  • [0.327] Application of AI to Develop a Digital Twin of Energy Communities: Conceptual Approach...
+  • [0.094] Security Job Management System Based on RFID and IOT Technology...
+  • [0.517] Futuristic Bigdata Framework with Optimization Techniques for Wind Energy Resource Assessment and Ma...
+  • [0.094] A Blockchain-Based Approach to Privacy Protection in Carbon Accounting...
+
+
+TOPIC 4 (193 papers, 3.0%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. federated                      (score: 0.1448)
+   2. federated learning             (score: 0.1337)
+   3. fl                             (score: 0.1252)
+   4. training                       (score: 0.0952)
+   5. local                          (score: 0.0460)
+   6. aggregation                    (score: 0.0413)
+   7. accuracy                       (score: 0.0334)
+   8. mechanism                      (score: 0.0311)
+   9. clients                        (score: 0.0306)
+  10. server                         (score: 0.0302)
+
+Representative Papers:
+  • [0.187] Learning From Crowds Using Graph Neural Networks With Attention Mechanism...
+  • [0.232] Class-Imbalanced Deep Learning via a Class-Balanced Ensemble...
+  • [0.094] Blockchain-Based Incentive Energy-Knowledge Trading in IoT: Joint Power Transfer and AI Design...
+  • [0.109] Machine Learning on Cloud With Blockchain: A Secure, Verifiable and Fair Approach to Outsource the L...
+  • [0.156] Cloud-Service-Based Blockchain Infrastructure for ML Data Incentives...
+
+
+TOPIC 5 (164 papers, 2.5%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. education                      (score: 0.2344)
+   2. teaching                       (score: 0.1452)
+   3. educational                    (score: 0.1252)
+   4. students                       (score: 0.0893)
+   5. higher                         (score: 0.0377)
+   6. training                       (score: 0.0343)
+   7. student                        (score: 0.0332)
+   8. resources                      (score: 0.0301)
+   9. universities                   (score: 0.0296)
+  10. campus                         (score: 0.0284)
+
+Representative Papers:
+  • [0.071] Blockchain for Fraud Prevention: A Work-History Fraud Prevention System...
+  • [0.075] Construction of Credit Bank System Based on Blockchain Technology...
+  • [0.330] The impact of blockchain big data algorithm technology on the interactive intelligent teaching mode ...
+  • [0.229] Research on the Construction of Adaptive Learning System Based on Knowledge Graph in the Context of ...
+  • [0.077] Academic Information Storage and Verification Using Blockchain Technologies...
+
+
+TOPIC 6 (50 papers, 0.8%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. immersive                      (score: 0.0685)
+   2. physical                       (score: 0.0617)
+   3. semantic                       (score: 0.0502)
+   4. experiences                    (score: 0.0425)
+   5. tools                          (score: 0.0403)
+   6. 3d                             (score: 0.0358)
+   7. finally                        (score: 0.0297)
+   8. concept                        (score: 0.0285)
+   9. devices                        (score: 0.0283)
+  10. virtual reality                (score: 0.0269)
+
+Representative Papers:
+  • [0.156] Reforming Supply Chain Systems in Metaverse...
+  • [0.154] INSTITUTIONALIZATION OF THE METAVERSE BASED ON THE DEVELOPMENT OF THE EXABYTE ECONOMY AND GIG ECONOM...
+  • [0.140] Geospatial Big Data Management and Computer Vision Algorithms, Remote Sensing and Image Recognition ...
+  • [0.208] Metaverse for the Energy Industry: Technologies, Applications, and Solutions...
+  • [0.165] Blockchain for the metaverse: A Review...
+
+
+TOPIC 7 (34 papers, 0.5%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. tourism                        (score: 0.5920)
+   2. travel                         (score: 0.1608)
+   3. cultural                       (score: 0.0650)
+   4. customer                       (score: 0.0571)
+   5. experiences                    (score: 0.0508)
+   6. data blockchain                (score: 0.0405)
+   7. digital technologies           (score: 0.0379)
+   8. cryptocurrencies               (score: 0.0358)
+   9. marketing                      (score: 0.0350)
+  10. consumer                       (score: 0.0293)
+
+Representative Papers:
+  • [0.209] The Role of Digital Tourism Platforms in Advancing Sustainable Development Goals in the Industry 4.0...
+  • [0.289] Construction of an Intelligent Tourism Public Service Platform Featuring Communication Big data and ...
+  • [0.383] Convergence of IOT in tourism industry: A pragmatic analysis...
+  • [0.504] Formulation of Silver Tourism Digital Industry Service Platform Based on Blockchain and Internet of ...
+  • [0.035] Information and Data Analysis Based on Big Data and Blockchain Technology in Promoting the Developme...
+

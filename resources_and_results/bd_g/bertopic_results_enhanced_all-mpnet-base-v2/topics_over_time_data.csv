@@ -1,0 +1,106 @@
+Topic,Words,Frequency,Timestamp,Name
+-1,"indonesia, data mining, economic, tool, peer",21,2014.989,-1_economic_enterprises_economy_health
+0,"traffic, visual, device, deployment, event",37,2014.989,0_traffic_privacy_mobility_citizens
+1,"health, disaster, sector, productivity, scope",22,2014.989,1_health_healthcare_media_sector
+2,"universities, educational, unbalanced, appeared, completely",2,2014.989,2_universities_educational_reform_profes...
+3,"website, websites, information resources, records, called",1,2014.989,3_pollution_economic_facilities_reductio...
+4,"resolution, neural networks, accessibility, video, images",1,2014.989,4_video_images_traffic_surveillance
+-1,"data mining, economic, citizens, private, health",120,2015.917,-1_economic_enterprises_economy_health
+0,"traffic, privacy, citizens, mobility, travel",201,2015.917,0_traffic_privacy_mobility_citizens
+1,"health, care, healthcare, sector, media",144,2015.917,1_health_healthcare_media_sector
+2,"educational, reform, sciences, universities, computer technology",8,2015.917,2_universities_educational_reform_profes...
+3,"facilities, residents, eventually, anti, weight",3,2015.917,3_pollution_economic_facilities_reductio...
+4,"video, traffic, visual, surveillance, images",4,2015.917,4_video_images_traffic_surveillance
+5,"million, warning system, video, conducting, successfully",4,2015.917,5_supply_poverty_productivity_climate
+6,"tourism, makers, sector, spots, blind",3,2015.917,6_tourism_travel_media_marketing
+7,"financial, reporting, data mining, enterprises, corporate",7,2015.917,7_financial_enterprises_companies_market...
+-1,"economic, media, data mining, enterprises, health",214,2016.833,-1_economic_enterprises_economy_health
+0,"traffic, privacy, mobility, travel, citizens",336,2016.833,0_traffic_privacy_mobility_citizens
+1,"health, media, healthcare, sector, social media",176,2016.833,1_health_healthcare_media_sector
+2,"universities, educational, professional, reform, video",36,2016.833,2_universities_educational_reform_profes...
+3,"economic, economic growth, aggregation, reduction, units",14,2016.833,3_pollution_economic_facilities_reductio...
+4,"video, surveillance, images, traffic, representation",12,2016.833,4_video_images_traffic_surveillance
+5,"markets, poverty, urban areas, productivity, length",12,2016.833,5_supply_poverty_productivity_climate
+6,"tourism, awareness, categories, gains, travel",10,2016.833,6_tourism_travel_media_marketing
+7,"financial, genetic, markets, criteria, ecological environment",6,2016.833,7_financial_enterprises_companies_market...
+8,"indoor, errors, filter, acceleration, particle",4,2016.833,8_indoor_video_optical_errors
+-1,"economic, community, device, climate, health",474,2017.75,-1_economic_enterprises_economy_health
+0,"traffic, privacy, mobility, citizens, protocol",701,2017.75,0_traffic_privacy_mobility_citizens
+1,"health, media, social media, disaster, healthcare",252,2017.75,1_health_healthcare_media_sector
+2,"educational, universities, language, professional, employment",63,2017.75,2_universities_educational_reform_profes...
+3,"accessibility, density, economics, facilities, variables",15,2017.75,3_pollution_economic_facilities_reductio...
+4,"video, images, traffic, surveillance, layers",67,2017.75,4_video_images_traffic_surveillance
+5,"presence, climate, sector, manually, awareness",13,2017.75,5_supply_poverty_productivity_climate
+6,"tourism, marketing, travel, experience, media",19,2017.75,6_tourism_travel_media_marketing
+7,"financial, companies, equity, enterprises, consumer",13,2017.75,7_financial_enterprises_companies_market...
+8,"indoor, estimated, optical, cognitive, errors",20,2017.75,8_indoor_video_optical_errors
+-1,"economic, economy, sector, enterprises, community",354,2018.667,-1_economic_enterprises_economy_health
+0,"traffic, privacy, citizens, mobility, forecasting",537,2018.667,0_traffic_privacy_mobility_citizens
+1,"health, healthcare, media, care, social media",263,2018.667,1_health_healthcare_media_sector
+2,"universities, educational, visual, institutions, language",30,2018.667,2_universities_educational_reform_profes...
+3,"economic, tree, density, accessibility, facilities",19,2018.667,3_pollution_economic_facilities_reductio...
+4,"images, video, traffic, visual, surveillance",32,2018.667,4_video_images_traffic_surveillance
+5,"supply, poverty, productivity, climate, marketing",17,2018.667,5_supply_poverty_productivity_climate
+6,"tourism, 2019, indonesia, between big, provinces",9,2018.667,6_tourism_travel_media_marketing
+7,"financial, profit, customers, class, enterprises",6,2018.667,7_financial_enterprises_companies_market...
+8,"indoor, exchange, errors, division, various industries",9,2018.667,8_indoor_video_optical_errors
+-1,"economic, enterprises, commerce, economy, health",439,2019.583,-1_economic_enterprises_economy_health
+0,"traffic, privacy, citizens, projects, mobility",582,2019.583,0_traffic_privacy_mobility_citizens
+1,"health, media, healthcare, care, emergency",345,2019.583,1_health_healthcare_media_sector
+2,"universities, educational, reform, language, professional",130,2019.583,2_universities_educational_reform_profes...
+3,"economic, pollution, economic growth, variables, gdp",29,2019.583,3_pollution_economic_facilities_reductio...
+4,"images, video, traffic, surveillance, extraction",38,2019.583,4_video_images_traffic_surveillance
+5,"poverty, et, supply, live, economy",22,2019.583,5_supply_poverty_productivity_climate
+6,"tourism, media, travel, province, holistic",22,2019.583,6_tourism_travel_media_marketing
+7,"financial, enterprises, equity, crisis, companies",21,2019.583,7_financial_enterprises_companies_market...
+8,"indoor, carrier, optical, video, protocol",11,2019.583,8_indoor_video_optical_errors
+-1,"economic, health, economy, enterprises, marketing",439,2020.5,-1_economic_enterprises_economy_health
+0,"traffic, privacy, mobility, travel, economic",486,2020.5,0_traffic_privacy_mobility_citizens
+1,"health, media, healthcare, sector, care",391,2020.5,1_health_healthcare_media_sector
+2,"universities, educational, reform, display, employment",94,2020.5,2_universities_educational_reform_profes...
+3,"pollution, facilities, economic, job, emotions",31,2020.5,3_pollution_economic_facilities_reductio...
+4,"video, images, traffic, surveillance, visual",23,2020.5,4_video_images_traffic_surveillance
+5,"supply, climate, poverty, sector, adoption",27,2020.5,5_supply_poverty_productivity_climate
+6,"tourism, travel, experience, media, cognitive",26,2020.5,6_tourism_travel_media_marketing
+7,"financial, enterprises, markets, companies, institutions",28,2020.5,7_financial_enterprises_companies_market...
+8,"video, indoor, meets, smooth, realized",3,2020.5,8_indoor_video_optical_errors
+-1,"economy, economic, enterprises, health, commerce",259,2021.417,-1_economic_enterprises_economy_health
+0,"traffic, privacy, travel, mobility, pollution",397,2021.417,0_traffic_privacy_mobility_citizens
+1,"health, media, healthcare, care, sector",336,2021.417,1_health_healthcare_media_sector
+2,"universities, educational, enterprises, health, professional",16,2021.417,2_universities_educational_reform_profes...
+3,"pollution, economic, digital economy, economy, facilities",33,2021.417,3_pollution_economic_facilities_reductio...
+4,"traffic, video, images, low cost, computer vision",7,2021.417,4_video_images_traffic_surveillance
+5,"supply, poverty, digitalization, sector, productivity",29,2021.417,5_supply_poverty_productivity_climate
+6,"tourism, media, travel, social media, under background",19,2021.417,6_tourism_travel_media_marketing
+7,"financial, companies, markets, enterprises, economy",19,2021.417,7_financial_enterprises_companies_market...
+8,"indoor, errors, filter, changed, cognitive",3,2021.417,8_indoor_video_optical_errors
+-1,"economic, enterprises, economy, mobility, health",279,2022.333,-1_economic_enterprises_economy_health
+0,"traffic, privacy, travel, mobility, pollution",332,2022.333,0_traffic_privacy_mobility_citizens
+1,"health, media, healthcare, disaster, sector",320,2022.333,1_health_healthcare_media_sector
+2,"universities, educational, institutions, community, professional",24,2022.333,2_universities_educational_reform_profes...
+3,"pollution, facilities, digital economy, economy, economic",22,2022.333,3_pollution_economic_facilities_reductio...
+4,"images, traffic, video, surveillance, computer vision",10,2022.333,4_video_images_traffic_surveillance
+5,"supply, informationization, sector, productivity, climate",20,2022.333,5_supply_poverty_productivity_climate
+6,"tourism, spots, western, marketing, media",15,2022.333,6_tourism_travel_media_marketing
+7,"financial, enterprises, ecosystem, institutions, indonesia",11,2022.333,7_financial_enterprises_companies_market...
+-1,"economic, enterprises, economy, digital transformation, health",250,2023.25,-1_economic_enterprises_economy_health
+0,"traffic, privacy, buildings, spatiotemporal, mobility",262,2023.25,0_traffic_privacy_mobility_citizens
+1,"health, healthcare, adoption, media, sector",313,2023.25,1_health_healthcare_media_sector
+2,"educational, universities, personnel, institutions, culture",22,2023.25,2_universities_educational_reform_profes...
+3,"accessibility, residents, employment, pollution, economic",26,2023.25,3_pollution_economic_facilities_reductio...
+4,"traffic, damage, video, images, japan",10,2023.25,4_video_images_traffic_surveillance
+5,"productivity, supply, sector, sub, climate",27,2023.25,5_supply_poverty_productivity_climate
+6,"tourism, border, travel, media, conceptual",14,2023.25,6_tourism_travel_media_marketing
+7,"financial, enterprises, institutions, company, companies",16,2023.25,7_financial_enterprises_companies_market...
+-1,"economic, commerce, economy, enterprises, climate",201,2024.167,-1_economic_enterprises_economy_health
+0,"traffic, privacy, mobility, predictive, pollution",197,2024.167,0_traffic_privacy_mobility_citizens
+1,"health, sector, healthcare, adoption, public sector",236,2024.167,1_health_healthcare_media_sector
+2,"educational, universities, employment, institutions, political",9,2024.167,2_universities_educational_reform_profes...
+3,"facilities, reduction, economic, pollution, residents",34,2024.167,3_pollution_economic_facilities_reductio...
+4,"traffic, video, images, surveillance, visual",18,2024.167,4_video_images_traffic_surveillance
+5,"productivity, supply, climate, sector, digitalization",25,2024.167,5_supply_poverty_productivity_climate
+6,"tourism, domestic, travel, marketing, hotspots",8,2024.167,6_tourism_travel_media_marketing
+7,"financial, enterprises, economic, sector, institutions",9,2024.167,7_financial_enterprises_companies_market...
+0,"pivotal role, critically, learning ml, deployment, forecasting",1,2025.083,0_traffic_privacy_mobility_citizens
+1,"tourism, ecosystem, adoption, significant positive, break",1,2025.083,1_health_healthcare_media_sector
+5,"conceptual, technologies including, underscores, date, faces",1,2025.083,5_supply_poverty_productivity_climate

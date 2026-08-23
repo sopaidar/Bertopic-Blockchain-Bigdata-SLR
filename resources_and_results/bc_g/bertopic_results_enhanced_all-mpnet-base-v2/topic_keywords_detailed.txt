@@ -1,0 +1,214 @@
+ENHANCED TOPIC MODELING RESULTS
+================================================================================
+Corpus: 5385 papers
+Topics: 9
+Parameters: eom clustering, min_size=30
+================================================================================
+
+
+TOPIC 0 (2499 papers, 46.4%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. supply                         (score: 0.0290)
+   2. supply chain                   (score: 0.0257)
+   3. financial                      (score: 0.0255)
+   4. food                           (score: 0.0183)
+   5. governance                     (score: 0.0175)
+   6. sector                         (score: 0.0173)
+   7. cryptocurrency                 (score: 0.0159)
+   8. innovation                     (score: 0.0153)
+   9. factors                        (score: 0.0145)
+  10. construction                   (score: 0.0138)
+
+Representative Papers:
+  • [1.000] BlockAdemiC: A Digital Distributed Verification System for Educational Activities in Higher Educatio...
+  • [1.000] BlockCertify: On the design and implementation of a secure verification and validation of educationa...
+  • [1.000] Low-carbon technology investment strategies with blockchain under subsidy policies...
+  • [1.000] Blockchain-enabled governance of greenwashing in the building material supply chain: A differential ...
+  • [1.000] How blockchain technology combats greenwashing: A game in a low-carbon preference market...
+
+
+TOPIC 1 (1694 papers, 31.5%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. iot                            (score: 0.0773)
+   2. smart cities                   (score: 0.0487)
+   3. internet things                (score: 0.0316)
+   4. urban                          (score: 0.0254)
+   5. things iot                     (score: 0.0249)
+   6. iot devices                    (score: 0.0217)
+   7. detection                      (score: 0.0208)
+   8. intelligent                    (score: 0.0206)
+   9. ai                             (score: 0.0198)
+  10. vehicles                       (score: 0.0194)
+
+Representative Papers:
+  • [0.403] Challenge/Response-Lifecycle development for Multi-Factor Self-Sovereign Identity Authentication...
+  • [0.455] Enhancing privacy in clustering and data mining: A novel approach for sensitive data protection...
+  • [0.271] Integrating Blockchain Technology into Mobility-as-a-Service Platforms for Smart Cities...
+  • [0.346] Handover Decisions for Ultra-Dense Networks in Smart Cities: A Survey...
+  • [0.575] Enhancing security in intelligent transport system network by integrating blockchain-based smart con...
+
+
+TOPIC 2 (367 papers, 6.8%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. health                         (score: 0.1135)
+   2. medical                        (score: 0.0924)
+   3. covid                          (score: 0.0724)
+   4. covid 19                       (score: 0.0685)
+   5. 19                             (score: 0.0680)
+   6. care                           (score: 0.0414)
+   7. pandemic                       (score: 0.0390)
+   8. disease                        (score: 0.0237)
+   9. health care                    (score: 0.0234)
+  10. electronic                     (score: 0.0229)
+
+Representative Papers:
+  • [0.238] 25 Years of Digital Health Toward Universal Health Coverage in Low- and Middle-Income Countries: Rap...
+  • [0.861] Corruption risks in COVID-19 vaccine deployment: lessons learned for future pandemic preparedness...
+  • [0.864] A systematic review of Digital Twins in efficient pandemic management with challenges and emerging t...
+  • [0.882] Ordering COVID-19 vaccines for social welfare with information updating: Optimal dynamic order polic...
+  • **[0.474] Role of Artificial Intelligence in Supporting the Performance of Surgical Robots: A Survey...
+
+
+TOPIC 3 (335 papers, 6.2%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. energy                         (score: 0.2044)
+   2. trading                        (score: 0.0884)
+   3. carbon                         (score: 0.0757)
+   4. grid                           (score: 0.0499)
+   5. renewable                      (score: 0.0496)
+   6. electricity                    (score: 0.0489)
+   7. renewable energy               (score: 0.0419)
+   8. market                         (score: 0.0385)
+   9. emissions                      (score: 0.0364)
+  10. consumption                    (score: 0.0298)
+
+Representative Papers:
+  • [0.455] Green fintech: Developing a research agenda...
+  • [0.217] Decoding sustainability: a tempting bibliometric review of blockchain in climate action for emerging...
+  • [0.234] Investigating the asymmetric impact of tourism, green fiscal policy, and fintech on environmental em...
+  • [0.252] Achieving development goals via digital government strategies for a sustainable digital economy that...
+  • [0.262] Evolution of Sustainable Finance and its Opportunities: A Bibliometric Analysis...
+
+
+TOPIC 4 (119 papers, 2.2%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. voting                         (score: 0.4863)
+   2. voting systems                 (score: 0.1220)
+   3. electronic                     (score: 0.0870)
+   4. democratic                     (score: 0.0505)
+   5. online                         (score: 0.0360)
+   6. political                      (score: 0.0308)
+   7. country                        (score: 0.0251)
+   8. citizens                       (score: 0.0230)
+   9. block chain                    (score: 0.0229)
+  10. participation                  (score: 0.0228)
+
+Representative Papers:
+  • [0.127] E-participation System: Leveraging Blockchain Technology to Enhance Democratic Engagement...
+  • [0.336] Improving eGovernment Services with Blockchain: Restoring Trust in e-voting Systems...
+  • [0.338] Citizens’ Perception of Blockchain-Based E-Voting Systems: Focusing on TAM...
+  • [0.339] Enhancing Online Petitions in Somalia for Civic Engagement and Policy-Making Using Blockchain...
+  • [0.341] Blockchain Technology in Improving Transparency and Efficiency in Government Operations...
+
+
+TOPIC 5 (101 papers, 1.9%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. land                           (score: 0.3584)
+   2. registration                   (score: 0.1225)
+   3. property                       (score: 0.1103)
+   4. estate                         (score: 0.1072)
+   5. real estate                    (score: 0.1057)
+   6. ownership                      (score: 0.0726)
+   7. india                          (score: 0.0389)
+   8. documents                      (score: 0.0304)
+   9. country                        (score: 0.0253)
+  10. rights                         (score: 0.0251)
+
+Representative Papers:
+  • [0.320] Blockchain for real estate provenance: an infrastructural step toward secure transactions in real es...
+  • [0.137] Georgia's blockchain-powered property registration: Never blocked, always secured - Ownership data k...
+  • [0.143] A Blockchain Framework for Proptech: Success Model Through Disintermediation and Self-regulation...
+  • [0.088] Blockchain-based Framework for Housing Establishments Support Services...
+  • [0.193] Blockchain-based digitization of land record through trust value-based consensus algorithm...
+
+
+TOPIC 6 (70 papers, 1.3%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. waste                          (score: 0.3737)
+   2. waste management               (score: 0.1811)
+   3. recycling                      (score: 0.0763)
+   4. water                          (score: 0.0734)
+   5. disposal                       (score: 0.0497)
+   6. environmental                  (score: 0.0470)
+   7. solid                          (score: 0.0385)
+   8. iot                            (score: 0.0363)
+   9. circular                       (score: 0.0298)
+  10. tracking                       (score: 0.0287)
+
+Representative Papers:
+  • [0.104] Blockchain-driven framework for construction waste recycling and reuse...
+  • [0.292] Policy recommendations for the development of efficient and smart waste management systems to suppor...
+  • [0.107] The Economic Theoretical Implications of Blockchain and Its Application in Marine Debris Removal...
+  • [0.173] SmartNoshWaste: Using Blockchain, Machine Learning, Cloud Computing and QR Code to Reduce Food Waste...
+  • [0.331] A review of smart technology usage in construction and demolition waste management...
+
+
+TOPIC 7 (47 papers, 0.9%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. uavs                           (score: 0.1709)
+   2. drones                         (score: 0.1497)
+   3. uav                            (score: 0.1497)
+   4. aerial                         (score: 0.0998)
+   5. unmanned                       (score: 0.0852)
+   6. unmanned aerial                (score: 0.0826)
+   7. aerial vehicles                (score: 0.0767)
+   8. vehicles                       (score: 0.0572)
+   9. 5g                             (score: 0.0526)
+  10. smart cities                   (score: 0.0383)
+
+Representative Papers:
+  • [0.063] A privacy-preserving location data collection framework for intelligent systems in edge computing...
+  • [0.025] Design Guidelines for Blockchain-Assisted 5G-UAV Networks...
+  • [0.021] Intelligent Blockchain-Enabled Communication and Services: Solutions for Moving Internet of Things D...
+  • [0.505] Vehicle to Everything (V2X) and Edge Computing: A Secure Lifecycle for UAV-Assisted Vehicle Network ...
+  • [0.594] Emerging Drone Trends for Blockchain-Based 5G Networks: Open Issues and Future Perspectives...
+
+
+TOPIC 8 (40 papers, 0.7%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. video                          (score: 0.2798)
+   2. surveillance                   (score: 0.1766)
+   3. recognition                    (score: 0.1194)
+   4. image                          (score: 0.1045)
+   5. biometrics                     (score: 0.0788)
+   6. biometric                      (score: 0.0624)
+   7. phase                          (score: 0.0539)
+   8. images                         (score: 0.0484)
+   9. verification                   (score: 0.0308)
+  10. smart cities                   (score: 0.0287)
+
+Representative Papers:
+  • [0.206] Digest of Blockchain Technologies to Design System for Big Image Data Provenance and Security...
+  • [0.167] Artificial Intelligence and Blockchain-Based Trading Framework for Satellite Images...
+  • [0.284] A scalable Blockchain based system for super resolution images manipulation...
+  • [0.396] Centralized Relationship Management Enhanced by Aadhar Integration and Face Recognition for Improved...
+  • [0.685] ARCHANGEL: Tamper-proofing video archives using temporal content hashes on the blockchain...
+

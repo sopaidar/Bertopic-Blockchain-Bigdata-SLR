@@ -1,0 +1,38 @@
+STATISTICS FOR SYSTEMATIC LITERATURE REVIEW
+================================================================================
+
+Total Papers Analyzed: 11329
+Topics Discovered: 14
+Outliers: 3565 (31.5%)
+
+YEAR DISTRIBUTION:
+--------------------------------------------------------------------------------
+2015: 84 papers
+2016: 494 papers
+2017: 820 papers
+2018: 1637 papers
+2019: 1276 papers
+2020: 1639 papers
+2021: 1548 papers
+2022: 1118 papers
+2023: 1033 papers
+2024: 940 papers
+2025: 737 papers
+2026: 3 papers
+
+TOPIC DISTRIBUTION:
+--------------------------------------------------------------------------------
+Topic 0: 4079 papers (36.0%)
+Topic 1: 1457 papers (12.9%)
+Topic 2: 565 papers (5.0%)
+Topic 3: 459 papers (4.1%)
+Topic 4: 308 papers (2.7%)
+Topic 5: 252 papers (2.2%)
+Topic 6: 234 papers (2.1%)
+Topic 7: 97 papers (0.9%)
+Topic 8: 74 papers (0.7%)
+Topic 9: 56 papers (0.5%)
+Topic 10: 53 papers (0.5%)
+Topic 11: 49 papers (0.4%)
+Topic 12: 44 papers (0.4%)
+Topic 13: 37 papers (0.3%)

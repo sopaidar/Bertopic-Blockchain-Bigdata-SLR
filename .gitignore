@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+env/
+venv/
+*/.venv/
+*/*/.venv/
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Python coverage reports
+.coverage
+htmlcov/
+*.cover
+*.py,cover
+.coverage.*
+
+# Subdirectories
+subdir1/__pycache__/
+subdir2/__pycache__/
+subdir1/*.pyc
+subdir2/*.pyc

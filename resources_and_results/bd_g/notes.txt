@@ -1,0 +1,8 @@
+IEEEXplore: 1220
+Sciencedirect: 831
+Scopus: 10533
+
+Total: 12584
+Duplicates: 1231
+
+Unique Total: 11353

@@ -1,0 +1,398 @@
+ENHANCED TOPIC MODELING RESULTS
+================================================================================
+Corpus: 11329 papers
+Topics: 17
+Parameters: eom clustering, min_size=100
+================================================================================
+
+
+TOPIC 0 (2636 papers, 23.3%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. digital                        (score: 0.0194)
+   2. analysis                       (score: 0.0167)
+   3. development                    (score: 0.0167)
+   4. information                    (score: 0.0161)
+   5. innovation                     (score: 0.0151)
+   6. social                         (score: 0.0150)
+   7. policy                         (score: 0.0146)
+   8. ai                             (score: 0.0141)
+   9. model                          (score: 0.0137)
+  10. technology                     (score: 0.0135)
+
+Representative Papers:
+  • [1.000] The role of open big data within the public sector, case study: Jordan...
+  • [1.000] Big data and E-government: A review...
+  • [1.000] Big Data Application for Nepalese Government: A Proposed Solution for Labor Migrant...
+  • [1.000] Big Data for E-Governance...
+  • [1.000] Sustaining the Open Government Data Movement Worldwide: Insights from Developing Countries...
+
+
+TOPIC 1 (1811 papers, 16.0%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. urban                          (score: 0.0274)
+   2. iot                            (score: 0.0255)
+   3. development                    (score: 0.0176)
+   4. applications                   (score: 0.0172)
+   5. computing                      (score: 0.0167)
+   6. internet                       (score: 0.0160)
+   7. cloud                          (score: 0.0153)
+   8. technologies                   (score: 0.0151)
+   9. management                     (score: 0.0149)
+  10. things                         (score: 0.0146)
+
+Representative Papers:
+  • [0.797] Optimization and empirical study on demonstration of smart city administrative system driven by big ...
+  • [0.968] Leveraging Deep Learning and IoT Big Data Analytics for The Determination of Development Priorities ...
+  • [0.985] Developing Garuda Smart City Model With Big Data Framework...
+  • [0.988] Smart City: Exploring the Role of Augmented Reality in Placemaking...
+  • [0.993] Artificial Intelligence in Smart City Analysis...
+
+
+TOPIC 2 (737 papers, 6.5%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. traffic                        (score: 0.0633)
+   2. transportation                 (score: 0.0406)
+   3. mobility                       (score: 0.0295)
+   4. urban                          (score: 0.0265)
+   5. road                           (score: 0.0251)
+   6. time                           (score: 0.0250)
+   7. vehicles                       (score: 0.0240)
+   8. travel                         (score: 0.0240)
+   9. transport                      (score: 0.0230)
+  10. model                          (score: 0.0194)
+
+Representative Papers:
+  • [0.071] Data visibility of cyclists: social justice implications of Strava Metro data in transport planning...
+  • [0.151] A review of smart vehicles in smart cities: Dangers, impacts, and the threat landscape...
+  • [0.082] Keynote presentation 2: The Sputnik of servgoods: Autonomous vehicles...
+  • [0.107] Urban Flow Pattern Mining Based on Multi-Source Heterogeneous Data Fusion and Knowledge Graph Embedd...
+  • [0.076] A New Digital Forensics Model of Smart City Automated Vehicles...
+
+
+TOPIC 3 (630 papers, 5.6%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. health                         (score: 0.0690)
+   2. healthcare                     (score: 0.0487)
+   3. medical                        (score: 0.0442)
+   4. care                           (score: 0.0350)
+   5. patients                       (score: 0.0222)
+   6. patient                        (score: 0.0184)
+   7. clinical                       (score: 0.0180)
+   8. health care                    (score: 0.0174)
+   9. system                         (score: 0.0156)
+  10. medicine                       (score: 0.0148)
+
+Representative Papers:
+  • [0.131] Evaluation of Smart Agitation Prediction and Management for Dementia Care and Novel Universal Villag...
+  • [0.195] Design & Development of Misinformation Analysis System for Government Prevention of Public Health Cr...
+  • [0.068] Analysis of the Impact of Abuse on Children by Using Big Data Method in Computer - A Case Study in J...
+  • [0.181] Beyond the Golden Era of public health: charting a path from sanitarianism to ecological public heal...
+  • [0.337] Design Framework of Smart Pension Platform Based on Big Data Technology...
+
+
+TOPIC 4 (601 papers, 5.3%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. security                       (score: 0.0604)
+   2. privacy                        (score: 0.0455)
+   3. blockchain                     (score: 0.0428)
+   4. iot                            (score: 0.0243)
+   5. information                    (score: 0.0228)
+   6. cloud                          (score: 0.0208)
+   7. attacks                        (score: 0.0205)
+   8. network                        (score: 0.0188)
+   9. cyber                          (score: 0.0181)
+  10. system                         (score: 0.0173)
+
+Representative Papers:
+  • [0.257] Digital Forensics Challenges to Big Data in the Cloud...
+  • [0.309] What do incident response practitioners need to know? A skillmap for the years ahead...
+  • [0.348] Big data security and privacy issues — A survey...
+  • [0.358] Experience constructing the Artifact Genome Project (AGP): Managing the domain's knowledge one artif...
+  • [0.347] The Internet of Things: Implications for Consumer Privacy & Security...
+
+
+TOPIC 5 (508 papers, 4.5%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. energy                         (score: 0.0688)
+   2. power                          (score: 0.0428)
+   3. grid                           (score: 0.0295)
+   4. construction                   (score: 0.0273)
+   5. building                       (score: 0.0264)
+   6. system                         (score: 0.0235)
+   7. electricity                    (score: 0.0213)
+   8. consumption                    (score: 0.0202)
+   9. bim                            (score: 0.0202)
+  10. buildings                      (score: 0.0200)
+
+Representative Papers:
+  • [0.267] Identifying challenges to smart buildings adoption in developing countries. The case of the Algerian...
+  • [0.247] Prefabricated Buildings for Smart Cities: A Literature Survey...
+  • [0.290] Zero carbon urban buildings (ZCUBs) in the era of climate change, digital transformation and energy ...
+  • [0.328] Industrial Internet Architecture Design for Intelligent Construction and Operation of Public Buildin...
+  • [0.312] Anomaly Detection in Public Street Lighting Data Using Unsupervised Clustering...
+
+
+TOPIC 6 (414 papers, 3.7%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. covid                          (score: 0.0894)
+   2. covid 19                       (score: 0.0886)
+   3. 19                             (score: 0.0881)
+   4. pandemic                       (score: 0.0584)
+   5. health                         (score: 0.0329)
+   6. epidemic                       (score: 0.0309)
+   7. 19 pandemic                    (score: 0.0268)
+   8. spread                         (score: 0.0223)
+   9. outbreak                       (score: 0.0212)
+  10. during                         (score: 0.0208)
+
+Representative Papers:
+  • [0.113] Public Medical Appeals and Government Online Responses: Big Data Analysis Based on Chinese Digital G...
+  • [0.137] The spreading process identification and influential factors analyze of the American opioid crisis b...
+  • [0.179] Text Mining and Visualisation of Post-Covid-19 Metaverse Online News Related to Sports in South Kore...
+  • [0.170] Uncovering Organization Emergent Digital Transformation Strategies to deal with Crises: A Review of ...
+  • [0.126] A systematic review of digital internal communication...
+
+
+TOPIC 7 (373 papers, 3.3%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. teaching                       (score: 0.0998)
+   2. education                      (score: 0.0821)
+   3. students                       (score: 0.0758)
+   4. college                        (score: 0.0425)
+   5. learning                       (score: 0.0368)
+   6. sports                         (score: 0.0357)
+   7. universities                   (score: 0.0328)
+   8. english                        (score: 0.0319)
+   9. college students               (score: 0.0307)
+  10. colleges                       (score: 0.0289)
+
+Representative Papers:
+  • [0.155] Simulation of college students' political and ideological tendency estimation model...
+  • [0.120] The Construction of "party Building + Curriculum Civics" Education Model for Chinese Grassroots Part...
+  • [0.105] Informatization of National Public Service Fitness in Constructing a Smart City Using Big Data...
+  • [0.105] Analysis of youth sports physical health data based on cloud computing and gait awareness...
+  • [0.111] Research on the Application of Artificial Intelligence in Taekwondo Sport...
+
+
+TOPIC 8 (315 papers, 2.8%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. image                          (score: 0.0569)
+   2. recognition                    (score: 0.0482)
+   3. video                          (score: 0.0420)
+   4. detection                      (score: 0.0388)
+   5. images                         (score: 0.0329)
+   6. traffic                        (score: 0.0284)
+   7. feature                        (score: 0.0272)
+   8. algorithm                      (score: 0.0258)
+   9. accuracy                       (score: 0.0231)
+  10. system                         (score: 0.0218)
+
+Representative Papers:
+  • [0.138] Intelligent Control Location Detection System Based on Machine Vision and Deep Learning...
+  • [0.121] An Announcer Shot Detection Algorithm for TV News Programs...
+  • [0.129] Investigation of Artificial Intelligence Algorithms in Robot Object Recognition Systems Under the Ba...
+  • [0.187] Study on Online Detecting System for Damaged Belt Edge Based on Intelligent Camera and RFID...
+  • [0.163] Application of a Classroom Check-In and Naming System...
+
+
+TOPIC 9 (235 papers, 2.1%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. proceedings                    (score: 0.0506)
+   2. proceedings contain            (score: 0.0505)
+   3. contain                        (score: 0.0472)
+   4. papers                         (score: 0.0461)
+   5. topics                         (score: 0.0437)
+   6. include                        (score: 0.0405)
+   7. learning                       (score: 0.0377)
+   8. conference                     (score: 0.0312)
+   9. system                         (score: 0.0300)
+  10. analysis                       (score: 0.0293)
+
+Representative Papers:
+  • [0.171] DOLAP 2023 - Proceedings of the 25th International Workshop on Design, Optimization, Languages and A...
+  • [0.213] Proceedings of the 2022 10th International Conference on Information Technology: IoT and Smart City,...
+  • [0.179] Cover Art...
+  • [0.144] Brain data bank (BDB) visualization, analytics and beyond...
+  • [0.197] [Copyright notice]...
+
+
+TOPIC 10 (194 papers, 1.7%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. agricultural                   (score: 0.0826)
+   2. food                           (score: 0.0800)
+   3. agriculture                    (score: 0.0632)
+   4. farmers                        (score: 0.0313)
+   5. technologies                   (score: 0.0281)
+   6. production                     (score: 0.0272)
+   7. crop                           (score: 0.0247)
+   8. farming                        (score: 0.0231)
+   9. safety                         (score: 0.0195)
+  10. products                       (score: 0.0168)
+
+Representative Papers:
+  • [0.084] Industry 4.0 in the Context of Agribusiness: A Systematic Literature Review...
+  • [0.150] Transition Pathway Palm Oil Research Framework Toward a Bio-Circular-Green Economy Model Using SWOT ...
+  • [0.304] Blockchain technology for a sustainable agri-food supply chain...
+  • [0.201] Study on Construction of Chinese Herbal Medicine Big Data Platform Based on Data Acquisition...
+  • [0.137] Prospect and research on agricultural non-point source pollution in China...
+
+
+TOPIC 11 (190 papers, 1.7%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. disaster                       (score: 0.1003)
+   2. emergency                      (score: 0.0705)
+   3. disasters                      (score: 0.0474)
+   4. management                     (score: 0.0390)
+   5. flood                          (score: 0.0358)
+   6. emergency management           (score: 0.0342)
+   7. risk                           (score: 0.0301)
+   8. disaster management            (score: 0.0271)
+   9. information                    (score: 0.0251)
+  10. natural                        (score: 0.0243)
+
+Representative Papers:
+  • [0.067] Risk and Responsibility: Understanding the Distribution of Serious Accident Punishment Act...
+  • [0.099] Civil society participation model: forest and land fire prevention policy in Jambi Province...
+  • [0.084] Sustainable Forest Governance: A New Policy Strategy in Handling Forest Fires in Jambi Province...
+  • [0.155] Adaptive response for climate change challenges for small and vulnerable coastal area (SVCA) countri...
+  • [0.180] Do typhoon disasters foster climate change concerns? Evidence from public discussions on social medi...
+
+
+TOPIC 12 (188 papers, 1.7%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. analytics                      (score: 0.0323)
+   2. quality                        (score: 0.0246)
+   3. techniques                     (score: 0.0211)
+   4. applications                   (score: 0.0208)
+   5. information                    (score: 0.0204)
+   6. challenges                     (score: 0.0195)
+   7. large                          (score: 0.0187)
+   8. business                       (score: 0.0184)
+   9. various                        (score: 0.0183)
+  10. tools                          (score: 0.0183)
+
+Representative Papers:
+  • [0.406] Ontology Augmented Data Lake System for Policy Support...
+  • [0.396] Semantic ETL — State-of-the-Art and Open Research Challenges...
+  • [0.271] A MACHINE LEARNING BASED DECISION SUPPORT FRAMEWORK FOR BIG DATA PIPELINE MODELING AND DESIGN...
+  • [0.316] Neural Networks as an Intellectualization Tool of OLAP Technology...
+  • [0.461] Developing a goal-driven data integration framework for effective data analytics...
+
+
+TOPIC 13 (168 papers, 1.5%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. urban                          (score: 0.0828)
+   2. spatial                        (score: 0.0512)
+   3. land                           (score: 0.0507)
+   4. areas                          (score: 0.0292)
+   5. housing                        (score: 0.0279)
+   6. facilities                     (score: 0.0273)
+   7. distribution                   (score: 0.0252)
+   8. spaces                         (score: 0.0249)
+   9. population                     (score: 0.0241)
+  10. residential                    (score: 0.0197)
+
+Representative Papers:
+  • [0.130] Territorial Space Optimization Method Based on Multi-Objective Genetic Algorithm and FLUS Model...
+  • [0.296] A New Endogenous–Exogenous Factor Framework to Analyze China’s Distinctive Land Supply Participation...
+  • [0.109] Evaluating the Quality of High-Frequency Pedestrian Commuting Streets: A Data-Driven Approach in She...
+  • [0.229] Modern urban forestry for modern cities: Technology challenges and opportunities for the remote sens...
+  • [0.252] ST-CNN+Transformer: A Novel Approach for Data Fusion and Urban Functional Zone Recognition...
+
+
+TOPIC 14 (129 papers, 1.1%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. tourism                        (score: 0.2212)
+   2. tourist                        (score: 0.0510)
+   3. tourists                       (score: 0.0422)
+   4. tourism industry               (score: 0.0358)
+   5. development                    (score: 0.0339)
+   6. industry                       (score: 0.0309)
+   7. destination                    (score: 0.0253)
+   8. analysis                       (score: 0.0245)
+   9. heritage                       (score: 0.0225)
+  10. information                    (score: 0.0208)
+
+Representative Papers:
+  • [0.159] Factor Analysis on Influence Factors of Campus Express Service Satisfaction Degree Based on SPSS Sta...
+  • [0.129] On the Development of Healthy Tourism Industry in Shandong Province under the Background of Big Data...
+  • [0.254] Big Data Based Analysis of the China’s Customer Service Industry in 2019...
+  • [0.268] Identifying influence coefficient based on SEM of service industry...
+  • [0.092] Rethinking tourism-driven urban transformation and social tourism impact: A scenario from a CEE city...
+
+
+TOPIC 15 (124 papers, 1.1%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. air                            (score: 0.1355)
+   2. air quality                    (score: 0.0774)
+   3. pollution                      (score: 0.0711)
+   4. air pollution                  (score: 0.0568)
+   5. inf                            (score: 0.0547)
+   6. quality                        (score: 0.0537)
+   7. weather                        (score: 0.0309)
+   8. inf inf                        (score: 0.0306)
+   9. pm                             (score: 0.0292)
+  10. prediction                     (score: 0.0272)
+
+Representative Papers:
+  • [0.138] AI-Enhanced Unmanned Aerial Vehicles for Search and Rescue Operations...
+  • [0.250] Comparison of Dose Rates from Four Surveys around the Fukushima Daiichi Nuclear Power Plant for Loca...
+  • [0.248] Weather Data Analytics Using Hadoop with Map-Reduce...
+  • [0.247] Weather data analysis using spark — An in-memory computing framework...
+  • [0.252] Rainfall Prediction System Using Machine Learning Fusion for Smart Cities...
+
+
+TOPIC 16 (107 papers, 0.9%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. bridge                         (score: 0.1486)
+   2. seismic                        (score: 0.1012)
+   3. concrete                       (score: 0.0430)
+   4. element                        (score: 0.0418)
+   5. stress                         (score: 0.0398)
+   6. response                       (score: 0.0346)
+   7. under                          (score: 0.0339)
+   8. design                         (score: 0.0331)
+   9. structure                      (score: 0.0329)
+  10. damage                         (score: 0.0324)
+
+Representative Papers:
+  • [1.000] Artificial Intelligence and Structural Health Monitoring of Bridges: A Review of the State-of-the-Ar...
+  • [1.000] Advances in AI-powered civil engineering throughout the entire lifecycle...
+  • [1.000] Optical Fiber-Based Structural Health Monitoring: Advancements, Applications, and Integration with A...
+  • [1.000] Modeling Remaining Service Life and Structural Health Monitoring of Roads with Machine Learning and ...
+  • [1.000] 2nd International Conference on Green Building, Civil Engineering and Smart City, GBCESC 2023...
+

@@ -1,0 +1,185 @@
+TOPIC MODELING RESULTS
+================================================================================
+
+Topic 0 (256 papers)
+--------------------------------------------------------------------------------
+  data: 0.0641
+  big: 0.0319
+  big data: 0.0313
+  processing: 0.0276
+  storage: 0.0228
+  computing: 0.0223
+  smart: 0.0215
+  pipeline: 0.0198
+  city: 0.0198
+  cloud: 0.0194
+
+Topic 1 (218 papers)
+--------------------------------------------------------------------------------
+  security: 0.0793
+  privacy: 0.0679
+  data: 0.0646
+  data security: 0.0331
+  protection: 0.0278
+  big: 0.0270
+  big data: 0.0260
+  blockchain: 0.0240
+  information: 0.0226
+  system: 0.0222
+
+Topic 2 (128 papers)
+--------------------------------------------------------------------------------
+  manufacturing: 0.0727
+  industry: 0.0674
+  40: 0.0651
+  industry 40: 0.0614
+  production: 0.0372
+  industrial: 0.0334
+  technologies: 0.0323
+  smart: 0.0261
+  value: 0.0250
+  chain: 0.0241
+
+Topic 3 (121 papers)
+--------------------------------------------------------------------------------
+  value: 0.0562
+  digital: 0.0459
+  chain: 0.0384
+  innovation: 0.0381
+  big: 0.0350
+  business: 0.0347
+  value chain: 0.0337
+  big data: 0.0333
+  transformation: 0.0322
+  digital transformation: 0.0291
+
+Topic 4 (98 papers)
+--------------------------------------------------------------------------------
+  agriculture: 0.0664
+  food: 0.0643
+  chain: 0.0307
+  value: 0.0296
+  technologies: 0.0279
+  digital: 0.0269
+  data: 0.0265
+  value chain: 0.0242
+  technology: 0.0207
+  production: 0.0174
+
+Topic 5 (83 papers)
+--------------------------------------------------------------------------------
+  prediction: 0.0452
+  learning: 0.0393
+  data: 0.0392
+  degradation: 0.0353
+  risk: 0.0334
+  gas: 0.0330
+  model: 0.0303
+  oil: 0.0283
+  pipeline: 0.0281
+  machine: 0.0257
+
+Topic 6 (67 papers)
+--------------------------------------------------------------------------------
+  digital: 0.0935
+  twin: 0.0902
+  digital twin: 0.0858
+  digital twins: 0.0550
+  twins: 0.0548
+  dt: 0.0451
+  physical: 0.0382
+  product: 0.0309
+  virtual: 0.0293
+  lifecycle: 0.0260
+
+Topic 7 (61 papers)
+--------------------------------------------------------------------------------
+  healthcare: 0.0733
+  health: 0.0710
+  clinical: 0.0546
+  data: 0.0446
+  patient: 0.0367
+  big: 0.0335
+  big data: 0.0329
+  care: 0.0325
+  medical: 0.0300
+  ai: 0.0265
+
+Topic 8 (57 papers)
+--------------------------------------------------------------------------------
+  data: 0.0784
+  open: 0.0596
+  open data: 0.0471
+  policy: 0.0401
+  public: 0.0352
+  government: 0.0348
+  value: 0.0331
+  organizations: 0.0306
+  governance: 0.0296
+  data value: 0.0250
+
+Topic 9 (51 papers)
+--------------------------------------------------------------------------------
+  energy: 0.1233
+  power: 0.0719
+  data: 0.0483
+  value: 0.0364
+  smart: 0.0315
+  big data: 0.0292
+  big: 0.0291
+  grid: 0.0285
+  consumption: 0.0242
+  building: 0.0231
+
+Topic 10 (41 papers)
+--------------------------------------------------------------------------------
+  circular: 0.0719
+  waste: 0.0533
+  environmental: 0.0488
+  sustainability: 0.0484
+  technologies: 0.0477
+  sustainable: 0.0453
+  ai: 0.0420
+  digital technologies: 0.0404
+  digital: 0.0390
+  economy: 0.0369
+
+Topic 11 (40 papers)
+--------------------------------------------------------------------------------
+  science: 0.1059
+  data science: 0.0977
+  education: 0.0794
+  data: 0.0693
+  learning: 0.0468
+  skills: 0.0390
+  big data: 0.0313
+  big: 0.0309
+  computer: 0.0305
+  knowledge: 0.0290
+
+Topic 12 (40 papers)
+--------------------------------------------------------------------------------
+  construction: 0.1209
+  bim: 0.0812
+  building: 0.0624
+  project: 0.0510
+  information: 0.0324
+  management: 0.0319
+  ai: 0.0294
+  industry: 0.0282
+  technologies: 0.0268
+  data: 0.0262
+
+Topic 13 (33 papers)
+--------------------------------------------------------------------------------
+  data: 0.0831
+  space: 0.0497
+  scientific: 0.0368
+  science: 0.0332
+  climate: 0.0274
+  sharing: 0.0240
+  services: 0.0234
+  metadata: 0.0224
+  big: 0.0216
+  project: 0.0215
+

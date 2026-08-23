@@ -1,0 +1,29 @@
+METHODS SECTION FOR DISSERTATION
+================================================================================
+
+Topic Modeling Methodology:
+
+We employed BERTopic (Grootendorst, 2022), a state-of-the-art neural topic modeling
+technique, to analyze 5385 academic abstracts. BERTopic combines transformer-based
+embeddings with UMAP dimensionality reduction and HDBSCAN clustering to identify
+coherent topics.
+
+Model Configuration:
+• Embedding Model: all-MiniLM-L6-v2 sentence transformer
+• Dimensionality Reduction: UMAP with 50 neighbors, 5 components
+• Clustering: HDBSCAN with minimum cluster size of 30
+• Vectorization: Count vectorizer with (1, 2) n-grams, max 2000 features
+
+Quality Assessment:
+Model quality was evaluated using multiple metrics:
+• Topic Coherence: 1.000
+• Topic Diversity: 0.933
+• Silhouette Score: -0.004
+• Coverage: 97.9%
+
+Results:
+The analysis identified 9 distinct topics with 2.1% of papers classified as outliers.
+
+References:
+Grootendorst, M. (2022). BERTopic: Neural topic modeling with a class-based
+  TF-IDF procedure. arXiv preprint arXiv:2203.05794.

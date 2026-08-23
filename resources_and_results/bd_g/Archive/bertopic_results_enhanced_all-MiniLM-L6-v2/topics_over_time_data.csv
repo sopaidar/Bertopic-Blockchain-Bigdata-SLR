@@ -1,0 +1,159 @@
+Topic,Words,Frequency,Timestamp,Name
+-1,"indonesia, evidence, crowdsourcing, device, event",32,2014.989,-1_iot_cloud computing_privacy_waste
+0,"traffic, sensors, sensing, iot, data center",29,2014.989,0_traffic_iot_image_water
+1,"contexts, clean, api, tech, child",9,2014.989,1_tax_public sector_carbon_privacy
+2,"opinion, disaster, discovery, concept smart, text mining",3,2014.989,2_covid_covid 19_19_pandemic
+3,"heart, remote, signals, initiative, iot",3,2014.989,3_medical_care_health care_medicine
+4,"threat, threats, cyber, privacy, wealth",1,2014.989,4_privacy_iot_blockchain technology_sche...
+5,"teaching, universities, students, education, courses",3,2014.989,5_teaching_education_students_universiti...
+6,"grid, owners, electricity, buildings, analyze data",3,2014.989,6_electricity_grid_electric_load
+9,"website, better understanding, websites, compare, house",1,2014.989,9_land_facilities_spaces_residential
+-1,"cloud computing, iot, waste, cyber, privacy",202,2015.917,-1_iot_cloud computing_privacy_waste
+0,"traffic, iot, sensors, military, sensor",126,2015.917,0_traffic_iot_image_water
+1,"open data, credit, public sector, surveillance, manufacturing",54,2015.917,1_tax_public sector_carbon_privacy
+2,"opinion, social media, sentiment, 19, covid",29,2015.917,2_covid_covid 19_19_pandemic
+3,"medical, care, health care, medicine, disease",39,2015.917,3_medical_care_health care_medicine
+4,"privacy, preserving, data privacy, iot, security privacy",13,2015.917,4_privacy_iot_blockchain technology_sche...
+5,"education, students, teaching, student, educational",10,2015.917,5_teaching_education_students_universiti...
+6,"grid, buildings, electricity, electric, saving",10,2015.917,6_electricity_grid_electric_load
+7,"agricultural, early warning, food, agriculture, centre",2,2015.917,7_agricultural_agriculture_food_de
+8,"tourism, decision makers, foreign, dashboard, sites",2,2015.917,8_tourism_destination_hospitality_travel
+9,"facilities, facility, educational, district, eventually",2,2015.917,9_land_facilities_spaces_residential
+12,"fraud, mining techniques, ci, profit, financial institutions",4,2015.917,12_fraud_stock_credit_neural
+13,"logistics, emissions, carbon, new business, you",1,2015.917,13_logistics_chain_supply chain_port
+-1,"iot, cloud computing, land, sensors, privacy",294,2016.833,-1_iot_cloud computing_privacy_waste
+0,"traffic, iot, water, mobility, sensor",252,2016.833,0_traffic_iot_image_water
+1,"inf, inf inf, open data, tax, public sector",87,2016.833,1_tax_public sector_carbon_privacy
+2,"social media, disaster, sentiment, news, opinion",34,2016.833,2_covid_covid 19_19_pandemic
+3,"medical, medicine, care, treatment, precision",30,2016.833,3_medical_care_health care_medicine
+4,"privacy, iot, scheme, sensitive, blockchain technology",30,2016.833,4_privacy_iot_blockchain technology_sche...
+5,"teaching, students, education, sports, universities",39,2016.833,5_teaching_education_students_universiti...
+6,"electricity, grid, load, electric, energy consumption",20,2016.833,6_electricity_grid_electric_load
+7,"agriculture, agricultural, food, poverty, urban areas",9,2016.833,7_agricultural_agriculture_food_de
+8,"tourism, education, cultural, filtering, destination",8,2016.833,8_tourism_destination_hospitality_travel
+9,"land, aggregation, unit, sales, data provided",2,2016.833,9_land_facilities_spaces_residential
+10,"bridge, segments, signal, 3d, concrete",5,2016.833,10_bridge_concrete_element_stress
+11,"employment, jobs, simulations, likely, high risk",1,2016.833,11_ethical_public sector_ethics_guidelin...
+12,"credit, stream, integral, fuzzy, bank",2,2016.833,12_fraud_stock_credit_neural
+13,"logistics, supply chain, chain, port, urban rural",7,2016.833,13_logistics_chain_supply chain_port
+-1,"iot, recommendation, clustering, cyber, cloud computing",552,2017.75,-1_iot_cloud computing_privacy_waste
+0,"traffic, iot, image, mobility, vehicles",551,2017.75,0_traffic_iot_image_water
+1,"privacy, open data, public sector, credit, manufacturing",110,2017.75,1_tax_public sector_carbon_privacy
+2,"social media, disaster, sentiment, opinion, covid",78,2017.75,2_covid_covid 19_19_pandemic
+3,"medical, care, activity, health care, wearable",86,2017.75,3_medical_care_health care_medicine
+4,"privacy, scheme, secure, iot, attacks",89,2017.75,4_privacy_iot_blockchain technology_sche...
+5,"teaching, students, education, educational, teachers",67,2017.75,5_teaching_education_students_universiti...
+6,"electricity, grid, electric, energy consumption, home",50,2017.75,6_electricity_grid_electric_load
+7,"agricultural, agriculture, food, precision, sensors",11,2017.75,7_agricultural_agriculture_food_de
+8,"tourism, destination, marketing, travel, spot",14,2017.75,8_tourism_destination_hospitality_travel
+9,"land, shopping, spaces, density, accessibility",8,2017.75,9_land_facilities_spaces_residential
+10,"reinforcement, bridge, longitudinal, square, equation",4,2017.75,10_bridge_concrete_element_stress
+11,"ethics, becomes, nor, targeting, harm",1,2017.75,11_ethical_public sector_ethics_guidelin...
+12,"fraud, card, credit, stock, transaction",10,2017.75,12_fraud_stock_credit_neural
+13,"logistics, supply chain, chain, exchange, express",6,2017.75,13_logistics_chain_supply chain_port
+-1,"iot, sensors, crime, waste, privacy",451,2018.667,-1_iot_cloud computing_privacy_waste
+0,"traffic, iot, vehicles, vehicle, image",377,2018.667,0_traffic_iot_image_water
+1,"open data, de, personal, tax, data governance",110,2018.667,1_tax_public sector_carbon_privacy
+2,"opinion, sentiment, social media, covid, covid 19",68,2018.667,2_covid_covid 19_19_pandemic
+3,"care, medical, health care, medicine, drug",59,2018.667,3_medical_care_health care_medicine
+4,"privacy, iot, secure, sensitive, blockchain technology",58,2018.667,4_privacy_iot_blockchain technology_sche...
+5,"teaching, education, students, universities, educational",33,2018.667,5_teaching_education_students_universiti...
+6,"electricity, grid, load, electric, energy consumption",58,2018.667,6_electricity_grid_electric_load
+7,"food, agricultural, agriculture, soil, chain",16,2018.667,7_agricultural_agriculture_food_de
+8,"tourism, healthy, indonesia, between big, destination",7,2018.667,8_tourism_destination_hospitality_travel
+9,"land, centers, residential, park, facilities",10,2018.667,9_land_facilities_spaces_residential
+10,"bridge, stress, isolation, concrete, surface",11,2018.667,10_bridge_concrete_element_stress
+11,"claims, ethical, ethics, computer technology, directed",2,2018.667,11_ethical_public sector_ethics_guidelin...
+12,"fraud, stock, neural, credit, neural network",8,2018.667,12_fraud_stock_credit_neural
+13,"logistics, chain, transport, supply chain, cold",8,2018.667,13_logistics_chain_supply chain_port
+-1,"iot, cloud computing, chain, collection, storage",536,2019.583,-1_iot_cloud computing_privacy_waste
+0,"traffic, iot, water, image, air",352,2019.583,0_traffic_iot_image_water
+1,"audit, public sector, manufacturing, tax, credit",136,2019.583,1_tax_public sector_carbon_privacy
+2,"covid, covid 19, 19, pandemic, epidemic",135,2019.583,2_covid_covid 19_19_pandemic
+3,"care, medical, medicine, health care, treatment",64,2019.583,3_medical_care_health care_medicine
+4,"privacy, blockchain technology, iot, secure, preserving",58,2019.583,4_privacy_iot_blockchain technology_sche...
+5,"teaching, education, students, universities, teachers",126,2019.583,5_teaching_education_students_universiti...
+6,"grid, electric, electricity, load, buildings",69,2019.583,6_electricity_grid_electric_load
+7,"de, food, agricultural, agriculture, poverty",19,2019.583,7_agricultural_agriculture_food_de
+8,"tourism, destination, travel, spot, village",21,2019.583,8_tourism_destination_hospitality_travel
+9,"prices, land, density, estate, facilities",20,2019.583,9_land_facilities_spaces_residential
+10,"bridge, element, concrete, displacement, bearing",68,2019.583,10_bridge_concrete_element_stress
+11,"ai technologies, public sector, guidelines, european, claims",7,2019.583,11_ethical_public sector_ethics_guidelin...
+12,"credit, card, fraud, crisis, stock",16,2019.583,12_fraud_stock_credit_neural
+13,"logistics, workshop, chain, supply chain, cross border",12,2019.583,13_logistics_chain_supply chain_port
+-1,"iot, climate, privacy, cloud computing, recommendation",475,2020.5,-1_iot_cloud computing_privacy_waste
+0,"traffic, iot, image, water, air",343,2020.5,0_traffic_iot_image_water
+1,"credit, tax, government data, public sector, privacy",166,2020.5,1_tax_public sector_carbon_privacy
+2,"covid, covid 19, 19, pandemic, epidemic",161,2020.5,2_covid_covid 19_19_pandemic
+3,"medical, care, medicine, health care, treatment",73,2020.5,3_medical_care_health care_medicine
+4,"privacy, blockchain technology, scheme, iot, secure",61,2020.5,4_privacy_iot_blockchain technology_sche...
+5,"teaching, education, students, universities, sports",100,2020.5,5_teaching_education_students_universiti...
+6,"grid, electric, electricity, buildings, load",57,2020.5,6_electricity_grid_electric_load
+7,"agricultural, food, agriculture, chain, climate",24,2020.5,7_agricultural_agriculture_food_de
+8,"tourism, los, de, destination, travel",27,2020.5,8_tourism_destination_hospitality_travel
+9,"land, facilities, spaces, density, spatial distribution",25,2020.5,9_land_facilities_spaces_residential
+10,"element, surface, bridge, stress, shape",5,2020.5,10_bridge_concrete_element_stress
+11,"public sector, information service, responsible, agenda, ethics",11,2020.5,11_ethical_public sector_ethics_guidelin...
+12,"stock, prediction model, neural network, neural, time series",12,2020.5,12_fraud_stock_credit_neural
+13,"logistics, port, cross border, border, parks",8,2020.5,13_logistics_chain_supply chain_port
+-1,"iot, waste, privacy, chain, collection",350,2021.417,-1_iot_cloud computing_privacy_waste
+0,"traffic, iot, travel, air, sensing",263,2021.417,0_traffic_iot_image_water
+1,"tax, digital economy, enterprise, data governance, carbon",139,2021.417,1_tax_public sector_carbon_privacy
+2,"covid 19, covid, 19, pandemic, social media",123,2021.417,2_covid_covid 19_19_pandemic
+3,"medical, care, health care, insurance, disease",50,2021.417,3_medical_care_health care_medicine
+4,"privacy, blockchain technology, iot, secure, sensitive",52,2021.417,4_privacy_iot_blockchain technology_sche...
+5,"students, education, teaching, universities, sports",14,2021.417,5_teaching_education_students_universiti...
+6,"grid, electricity, energy consumption, load, electric",31,2021.417,6_electricity_grid_electric_load
+7,"agricultural, food, agriculture, oil, precision",25,2021.417,7_agricultural_agriculture_food_de
+8,"tourism, destination, spot, covid, covid 19",18,2021.417,8_tourism_destination_hospitality_travel
+9,"spaces, residential, land, facilities, prices",16,2021.417,9_land_facilities_spaces_residential
+10,"underground, bridge, equipment, water, ground",1,2021.417,10_bridge_concrete_element_stress
+11,"public sector, ethics, ethical, guidelines, rights",21,2021.417,11_ethical_public sector_ethics_guidelin...
+12,"credit, house, investors, neural network, neural",8,2021.417,12_fraud_stock_credit_neural
+13,"logistics, carbon, supply chain, chain, data exchange",7,2021.417,13_logistics_chain_supply chain_port
+-1,"iot, chain, cloud computing, mobility, supply chain",353,2022.333,-1_iot_cloud computing_privacy_waste
+0,"traffic, iot, travel, water, air",248,2022.333,0_traffic_iot_image_water
+1,"digital economy, tax, carbon, manufacturing, administration",128,2022.333,1_tax_public sector_carbon_privacy
+2,"covid, covid 19, 19, pandemic, disaster",83,2022.333,2_covid_covid 19_19_pandemic
+3,"medical, care, medicine, health care, disease",55,2022.333,3_medical_care_health care_medicine
+4,"privacy, blockchain technology, iot, scheme, secure",46,2022.333,4_privacy_iot_blockchain technology_sche...
+5,"teaching, students, education, universities, educational",28,2022.333,5_teaching_education_students_universiti...
+6,"electricity, carbon, electric, load, grid",27,2022.333,6_electricity_grid_electric_load
+7,"agricultural, food, agriculture, oil, yield",15,2022.333,7_agricultural_agriculture_food_de
+8,"tourism, hospitality, spot, spots, destination",14,2022.333,8_tourism_destination_hospitality_travel
+9,"facilities, residential, inf, land, density",11,2022.333,9_land_facilities_spaces_residential
+11,"public sector, ethical, responsible, ethics, administration",16,2022.333,11_ethical_public sector_ethics_guidelin...
+12,"fraud, credit, prediction model, neural, sales",5,2022.333,12_fraud_stock_credit_neural
+13,"logistics, port, service quality, cross border, uncertain",4,2022.333,13_logistics_chain_supply chain_port
+-1,"iot, privacy, waste, carbon, collection",310,2023.25,-1_iot_cloud computing_privacy_waste
+0,"traffic, iot, water, vehicle, image",213,2023.25,0_traffic_iot_image_water
+1,"tax, enterprise, firms, carbon, privacy",164,2023.25,1_tax_public sector_carbon_privacy
+2,"covid, covid 19, 19, pandemic, sentiment",71,2023.25,2_covid_covid 19_19_pandemic
+3,"care, medical, health care, medicine, adjusted",38,2023.25,3_medical_care_health care_medicine
+4,"privacy, iot, scheme, blockchain technology, secure",28,2023.25,4_privacy_iot_blockchain technology_sche...
+5,"education, teaching, students, talent, sports",24,2023.25,5_teaching_education_students_universiti...
+6,"electricity, buildings, carbon, grid, electric",20,2023.25,6_electricity_grid_electric_load
+7,"agricultural, agriculture, food, chain, soil",21,2023.25,7_agricultural_agriculture_food_de
+8,"tourism, destination, image, border, sentiment",13,2023.25,8_tourism_destination_hospitality_travel
+9,"land, park, employment, centers, accessibility",13,2023.25,9_land_facilities_spaces_residential
+10,"bridge, concrete, soil, foundation, numerical",1,2023.25,10_bridge_concrete_element_stress
+11,"ethical, ethics, administration, ai technologies, public sector",16,2023.25,11_ethical_public sector_ethics_guidelin...
+12,"gdp, decomposition, stock, indexes, exchange",5,2023.25,12_fraud_stock_credit_neural
+13,"logistics, carbon, supply chain, chain, emissions",3,2023.25,13_logistics_chain_supply chain_port
+-1,"iot, waste, climate, land, collaborative",286,2024.167,-1_iot_cloud computing_privacy_waste
+0,"traffic, iot, vehicle, mobility, air",153,2024.167,0_traffic_iot_image_water
+1,"tax, carbon, firms, audit, public sector",139,2024.167,1_tax_public sector_carbon_privacy
+2,"disaster, covid, covid 19, 19, pandemic",27,2024.167,2_covid_covid 19_19_pandemic
+3,"medical, care, medicine, health care, precision",25,2024.167,3_medical_care_health care_medicine
+4,"privacy, iot, secure, preserving, threats",19,2024.167,4_privacy_iot_blockchain technology_sche...
+5,"teaching, students, education, student, educational",8,2024.167,5_teaching_education_students_universiti...
+6,"electricity, electric, carbon, grid, buildings",16,2024.167,6_electricity_grid_electric_load
+7,"agricultural, agriculture, food, soil, yield",23,2024.167,7_agricultural_agriculture_food_de
+8,"tourism, destination, image, travel, ten",6,2024.167,8_tourism_destination_hospitality_travel
+9,"spaces, facilities, land, residential, parks",15,2024.167,9_land_facilities_spaces_residential
+11,"public sector, ethics, ethical, justice, guidelines",11,2024.167,11_ethical_public sector_ethics_guidelin...
+12,"forecast, fraud, credit, january, card",6,2024.167,12_fraud_stock_credit_neural
+13,"logistics, channels, nodes, transport, supply chain",3,2024.167,13_logistics_chain_supply chain_port
+-1,"evidence, underscores, technologies including, vosviewer, prevalent",1,2025.083,-1_iot_cloud computing_privacy_waste
+6,"grid, pivotal role, placed, roadmap, engineers",1,2025.083,6_electricity_grid_electric_load
+11,"responsible, tourism, entrepreneurial, ethical, gender",1,2025.083,11_ethical_public sector_ethics_guidelin...

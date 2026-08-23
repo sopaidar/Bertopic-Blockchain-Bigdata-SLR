@@ -1,0 +1,214 @@
+ENHANCED TOPIC MODELING RESULTS
+================================================================================
+Corpus: 11329 papers
+Topics: 9
+Parameters: eom clustering, min_size=50
+================================================================================
+
+
+TOPIC 0 (4069 papers, 35.9%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. traffic                        (score: 0.0665)
+   2. privacy                        (score: 0.0481)
+   3. mobility                       (score: 0.0286)
+   4. citizens                       (score: 0.0252)
+   5. travel                         (score: 0.0250)
+   6. pollution                      (score: 0.0211)
+   7. economic                       (score: 0.0190)
+   8. buildings                      (score: 0.0185)
+   9. forecasting                    (score: 0.0177)
+  10. ict                            (score: 0.0175)
+
+Representative Papers:
+  • [1.000] The Application of Blockchain Technology in E-Government in China...
+  • [1.000] Bootstrapping a Blockchain Based Ecosystem for Big Data Exchange...
+  • [1.000] Improving Data Security, Interoperability, and Veracity using Blockchain for One Data Governance, Ca...
+  • [1.000] SLARS: Secure Lightweight Authentication for Roaming Service in Smart City...
+  • [1.000] Differential-Privacy-Based Citizen Privacy Preservation in E-Government Applications...
+
+
+TOPIC 1 (2799 papers, 24.7%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. health                         (score: 0.0745)
+   2. healthcare                     (score: 0.0467)
+   3. media                          (score: 0.0464)
+   4. sector                         (score: 0.0376)
+   5. care                           (score: 0.0363)
+   6. social media                   (score: 0.0338)
+   7. disaster                       (score: 0.0312)
+   8. adoption                       (score: 0.0292)
+   9. public sector                  (score: 0.0289)
+  10. emergency                      (score: 0.0279)
+
+Representative Papers:
+  • [0.257] Based on Public Health Service in Smart Medical Comprehensive Service Platform...
+  • [0.354] Research on China's ‘s Fertility Policy under the Background of Intelligent Society -Based on CGSS20...
+  • [0.204] Research on Social Organizations Participating in Public Crisis Management in the Internet Era...
+  • [0.282] A Prescription Trend Analysis using Medical Insurance Claim Big Data...
+  • [0.362] Big Data Application for Long-Term Care Insurance...
+
+
+TOPIC 2 (434 papers, 3.8%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. universities                   (score: 0.1755)
+   2. educational                    (score: 0.1441)
+   3. reform                         (score: 0.0651)
+   4. professional                   (score: 0.0547)
+   5. language                       (score: 0.0512)
+   6. employment                     (score: 0.0429)
+   7. class                          (score: 0.0378)
+   8. display                        (score: 0.0371)
+   9. institutions                   (score: 0.0357)
+  10. culture                        (score: 0.0350)
+
+Representative Papers:
+  • [0.151] Community Practice of the Integration of Sports and Medicine in China: Typical Models, Realistic Dil...
+  • [0.148] The Application of Adaptive Analytic Hierarchy Process Driven by Multisource Big Data in the Trainin...
+  • [0.148] Identifying future directions for IC research in education: a literature review...
+  • [0.170] Design of Sports Competition Assistant Evaluation System Based on Big Data and Action Recognition Al...
+  • [0.147] Comparative Analysis of Big Data Utilization at Vocational and Productivity Training Centers (BBPVP)...
+
+
+TOPIC 3 (227 papers, 2.0%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. pollution                      (score: 0.0909)
+   2. economic                       (score: 0.0821)
+   3. facilities                     (score: 0.0755)
+   4. reduction                      (score: 0.0576)
+   5. density                        (score: 0.0508)
+   6. accessibility                  (score: 0.0506)
+   7. residents                      (score: 0.0489)
+   8. economy                        (score: 0.0472)
+   9. digital economy                (score: 0.0445)
+  10. regression                     (score: 0.0362)
+
+Representative Papers:
+  • [0.236] Automatic built-up area extraction by feature-level fusion of Luojia 1–01 nighttime light and Sentin...
+  • [0.231] Research note: Integrating big data to predict tree root blockages across sewer networks...
+  • [0.226] Big data challenges in airborne hyperspectral image for urban landuse classification...
+  • [0.221] Expansion of Impervious Surface Area in Pekanbaru (1990-2018) and Predictions for 2038 Using Big Dat...
+  • [0.203] Stress of spatial orientation of floating populations into Tibet on fragile ecosystem—Using geo-tagg...
+
+
+TOPIC 4 (222 papers, 2.0%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. video                          (score: 0.2253)
+   2. images                         (score: 0.1942)
+   3. traffic                        (score: 0.1642)
+   4. surveillance                   (score: 0.1114)
+   5. visual                         (score: 0.0779)
+   6. extraction                     (score: 0.0599)
+   7. computer vision                (score: 0.0562)
+   8. enhancement                    (score: 0.0399)
+   9. retrieval                      (score: 0.0390)
+  10. trained                        (score: 0.0368)
+
+Representative Papers:
+  • [0.293] Management of Traffic in Smart Cities Using Optical Character Recognition for Notifying Users...
+  • [0.311] Smart city and geospatiality: Hobart deeply learned...
+  • [0.283] An Improved YOLO-Based Waste Detection Model and Its Integration to Robotic Gripping Systems...
+  • [0.361] Estimation of building height using a single street view image via deep neural networks...
+  • [0.363] Biometrics 2.0 for the Security of Smart Cities...
+
+
+TOPIC 5 (197 papers, 1.7%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. supply                         (score: 0.0773)
+   2. poverty                        (score: 0.0612)
+   3. productivity                   (score: 0.0586)
+   4. climate                        (score: 0.0513)
+   5. sector                         (score: 0.0495)
+   6. adoption                       (score: 0.0353)
+   7. digitalization                 (score: 0.0348)
+   8. economic                       (score: 0.0296)
+   9. costs                          (score: 0.0252)
+  10. consumer                       (score: 0.0244)
+
+Representative Papers:
+  • [0.138] Research on the Influencing Factors of Quality and Safety Control of the Whole Industrial Chain of A...
+  • [0.151] Design and Implementation of the Smart Food Safety Defense Platform...
+  • [0.145] Research on Intelligent Supervision and Application System of Food Traceability Based on Blockchain ...
+  • [0.157] Research Progress of Near-Infrared Spectroscopy in the Detection of Edible Oil Adulteration...
+  • [0.153] The power, potential, benefits, and challenges of implementing high-throughput sequencing in food sa...
+
+
+TOPIC 6 (145 papers, 1.3%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. tourism                        (score: 0.7658)
+   2. travel                         (score: 0.0625)
+   3. media                          (score: 0.0530)
+   4. marketing                      (score: 0.0400)
+   5. experience                     (score: 0.0382)
+   6. social media                   (score: 0.0323)
+   7. keywords                       (score: 0.0289)
+   8. spots                          (score: 0.0286)
+   9. cognitive                      (score: 0.0220)
+  10. economic                       (score: 0.0213)
+
+Representative Papers:
+  • [0.151] Big data analysis of Korean travelers’ behavior in the post-COVID-19 era...
+  • [0.127] Weibo users and Academia's foci on tourism safety: Implications from institutional differences and d...
+  • [0.131] A Proposed DISE Approach for Tourist Destination Crisis Management...
+  • [0.165] Fluctuations in Hong Kong hotel industry room rates under the 2019 novel coronavirus (COVID-19) outb...
+  • [0.187] Tourism research after the COVID-19 outbreak: Insights for more sustainable, local and smart cities...
+
+
+TOPIC 7 (136 papers, 1.2%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. financial                      (score: 0.4644)
+   2. enterprises                    (score: 0.1205)
+   3. companies                      (score: 0.0698)
+   4. markets                        (score: 0.0598)
+   5. institutions                   (score: 0.0558)
+   6. economic                       (score: 0.0499)
+   7. economy                        (score: 0.0455)
+   8. equity                         (score: 0.0430)
+   9. profit                         (score: 0.0330)
+  10. crisis                         (score: 0.0306)
+
+Representative Papers:
+  • [0.160] Optimizing Network and Systems Management for Fraud Detection: A High-Performance Approach Using Ran...
+  • [0.159] Credit Card-Not-Present Fraud Detection and Prevention Using Big Data Analytics Algorithms...
+  • [0.159] Adapting Machine Learning Techniques for Credit Card Fraud Detection...
+  • [0.159] A Deep Neural Network Algorithm for Detecting Credit Card Fraud...
+  • [0.152] Research on Operation Perception of Treasury Centralized Payment Based on Spark...
+
+
+TOPIC 8 (50 papers, 0.4%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. indoor                         (score: 0.5867)
+   2. video                          (score: 0.1693)
+   3. optical                        (score: 0.1348)
+   4. errors                         (score: 0.1173)
+   5. carrier                        (score: 0.1046)
+   6. estimated                      (score: 0.0993)
+   7. cognitive                      (score: 0.0869)
+   8. filter                         (score: 0.0860)
+   9. protocol                       (score: 0.0725)
+  10. realized                       (score: 0.0581)
+
+Representative Papers:
+  • [1.000] Cognitive Indoor Positioning Using Sparse Visible Light Source...
+  • [1.000] Self-Calibrated Multi-Floor Localization Based on Wi-Fi Ranging/Crowdsourced Fingerprinting and Low-...
+  • [1.000] Low Power Sensor Location Prediction Using Spatial Dimension Transformation and Pattern Recognition...
+  • [1.000] Positioning as service for 5G IoT networks...
+  • [1.000] Research on Real-Time Compression and Transmission Method of Motion Video Data Under Internet of Thi...
+

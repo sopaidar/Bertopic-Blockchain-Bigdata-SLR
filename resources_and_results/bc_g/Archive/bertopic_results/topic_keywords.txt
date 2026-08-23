@@ -1,0 +1,185 @@
+TOPIC MODELING RESULTS
+================================================================================
+
+Topic 0 (1258 papers)
+--------------------------------------------------------------------------------
+  blockchain: 0.0465
+  technology: 0.0347
+  government: 0.0286
+  blockchain technology: 0.0274
+  system: 0.0247
+  data: 0.0230
+  smart: 0.0218
+  information: 0.0203
+  public: 0.0201
+  chain: 0.0190
+
+Topic 1 (647 papers)
+--------------------------------------------------------------------------------
+  iot: 0.0560
+  data: 0.0419
+  smart: 0.0412
+  security: 0.0409
+  devices: 0.0329
+  blockchain: 0.0277
+  internet: 0.0250
+  privacy: 0.0248
+  vehicles: 0.0225
+  cities: 0.0223
+
+Topic 2 (357 papers)
+--------------------------------------------------------------------------------
+  healthcare: 0.0645
+  health: 0.0624
+  medical: 0.0533
+  data: 0.0445
+  covid19: 0.0438
+  patients: 0.0437
+  patient: 0.0329
+  blockchain: 0.0328
+  system: 0.0293
+  privacy: 0.0253
+
+Topic 3 (270 papers)
+--------------------------------------------------------------------------------
+  energy: 0.1334
+  trading: 0.0636
+  carbon: 0.0498
+  power: 0.0425
+  electricity: 0.0354
+  smart: 0.0344
+  charging: 0.0320
+  energy trading: 0.0317
+  grid: 0.0315
+  electric: 0.0305
+
+Topic 4 (239 papers)
+--------------------------------------------------------------------------------
+  learning: 0.0488
+  smart: 0.0428
+  proceedings contain: 0.0376
+  proceedings: 0.0374
+  contain: 0.0367
+  topics: 0.0359
+  detection: 0.0351
+  papers: 0.0346
+  include: 0.0325
+  machine: 0.0293
+
+Topic 5 (201 papers)
+--------------------------------------------------------------------------------
+  adoption: 0.0626
+  blockchain: 0.0573
+  government: 0.0462
+  technology: 0.0430
+  blockchain technology: 0.0409
+  subsidy: 0.0408
+  supply: 0.0377
+  blockchain adoption: 0.0365
+  factors: 0.0352
+  chain: 0.0343
+
+Topic 6 (172 papers)
+--------------------------------------------------------------------------------
+  cryptocurrency: 0.0992
+  financial: 0.0655
+  cryptocurrencies: 0.0654
+  bitcoin: 0.0451
+  digital: 0.0433
+  money: 0.0378
+  currency: 0.0337
+  fintech: 0.0307
+  market: 0.0262
+  investors: 0.0248
+
+Topic 7 (168 papers)
+--------------------------------------------------------------------------------
+  digital: 0.0672
+  technologies: 0.0407
+  development: 0.0332
+  transformation: 0.0331
+  government: 0.0297
+  digital transformation: 0.0296
+  green: 0.0293
+  innovation: 0.0291
+  ai: 0.0252
+  public: 0.0237
+
+Topic 8 (117 papers)
+--------------------------------------------------------------------------------
+  voting: 0.2093
+  evoting: 0.0955
+  system: 0.0611
+  electronic: 0.0469
+  blockchain: 0.0459
+  systems: 0.0401
+  technology: 0.0334
+  process: 0.0324
+  security: 0.0281
+  blockchain technology: 0.0270
+
+Topic 9 (57 papers)
+--------------------------------------------------------------------------------
+  waste: 0.2179
+  waste management: 0.1139
+  management: 0.0870
+  recycling: 0.0450
+  collection: 0.0399
+  environmental: 0.0346
+  smart: 0.0326
+  system: 0.0296
+  blockchain: 0.0266
+  monitoring: 0.0258
+
+Topic 10 (54 papers)
+--------------------------------------------------------------------------------
+  construction: 0.1935
+  industry: 0.0717
+  blockchain: 0.0376
+  technology: 0.0331
+  management: 0.0315
+  building: 0.0290
+  projects: 0.0263
+  digital: 0.0240
+  blockchain technology: 0.0236
+  built: 0.0223
+
+Topic 11 (48 papers)
+--------------------------------------------------------------------------------
+  cybersecurity: 0.0715
+  cyber: 0.0658
+  security: 0.0532
+  threat: 0.0450
+  threats: 0.0431
+  detection: 0.0388
+  attacks: 0.0324
+  ai: 0.0290
+  information: 0.0258
+  learning: 0.0248
+
+Topic 12 (41 papers)
+--------------------------------------------------------------------------------
+  consensus: 0.1899
+  nodes: 0.0878
+  algorithm: 0.0743
+  blockchain: 0.0468
+  protocol: 0.0462
+  node: 0.0398
+  algorithms: 0.0345
+  transaction: 0.0332
+  network: 0.0308
+  performance: 0.0303
+
+Topic 13 (36 papers)
+--------------------------------------------------------------------------------
+  6g: 0.2005
+  networks: 0.0797
+  5g: 0.0789
+  communication: 0.0624
+  network: 0.0530
+  applications: 0.0435
+  wireless: 0.0422
+  technologies: 0.0363
+  technology: 0.0309
+  smart: 0.0307
+

@@ -1,0 +1,114 @@
+Topic,Words,Frequency,Timestamp,Name
+0,"ideal, content, almost, 30, potentially",2,2014.99,0_supply_financial_supply chain_scheme
+-1,"credit, trusted, products, meta, user data",5,2015.909,-1_voting_quantum_news_construction
+0,"publication, credibility, transactions, commerce, towards",5,2015.909,0_supply_financial_supply chain_scheme
+1,"medical, records, providers, blockchain big, healthcare",2,2015.909,1_healthcare_medical_health_care
+4,"clusters, bitcoin, micro, behind, proved",1,2015.909,4_bitcoin_cryptocurrency_ethereum_transa...
+5,"secured, transportation, trusted, intelligent transportation, applications blockchain",1,2015.909,5_vehicles_vehicle_vehicular_location
+-1,"media, news, hadoop, resources, job",10,2016.818,-1_voting_quantum_news_construction
+0,"devices, signature, data protection, provenance, government",51,2016.818,0_supply_financial_supply chain_scheme
+1,"medical, health, healthcare, records, care",6,2016.818,1_healthcare_medical_health_care
+2,"products, tracking, double, hash, stored",1,2016.818,2_food_agriculture_supply_supply chain
+3,"energy, power, urban, transaction, electricity",5,2016.818,3_energy_power_grid_electricity
+4,"bitcoin, money, entities, transactions, regulations",3,2016.818,4_bitcoin_cryptocurrency_ethereum_transa...
+6,"machines, urban, centered, expanding, balancing",1,2016.818,6_cities_city_smart city_smart cities
+8,"objects, contract, code, smart contract, economies",1,2016.818,8_contract_vulnerability_vulnerabilities...
+-1,"spectrum, economy, web, sharing economy, quantum",44,2017.727,-1_voting_quantum_news_construction
+0,"scheme, financial, transactions, block, devices",209,2017.727,0_supply_financial_supply chain_scheme
+1,"medical, healthcare, health, medical data, care",26,2017.727,1_healthcare_medical_health_care
+2,"provenance, forest, food, resources, goods",2,2017.727,2_food_agriculture_supply_supply chain
+3,"energy, power, electricity, grid, electric",8,2017.727,3_energy_power_grid_electricity
+4,"bitcoin, ethereum, transaction, transactions, cryptocurrency",15,2017.727,4_bitcoin_cryptocurrency_ethereum_transa...
+5,"vehicles, vehicular, vehicle, certificate, authority",4,2017.727,5_vehicles_vehicle_vehicular_location
+6,"city, smart city, cities, technological, smart cities",4,2017.727,6_cities_city_smart city_smart cities
+7,"affected, sector, pre, detailed, cases",2,2017.727,7_construction_project_bim_engineering
+8,"vulnerability, code, contract, vulnerabilities, programming",3,2017.727,8_contract_vulnerability_vulnerabilities...
+11,"video, fog, surveillance, intensive, uav",1,2017.727,11_uav_drones_data sharing_scheme
+-1,"voting, news, bim, economy, quantum",45,2018.636,-1_voting_quantum_news_construction
+0,"financial, transaction, block, scheme, supply",301,2018.636,0_supply_financial_supply chain_scheme
+1,"healthcare, medical, health, records, care",44,2018.636,1_healthcare_medical_health_care
+2,"food, agriculture, products, production, supply",14,2018.636,2_food_agriculture_supply_supply chain
+3,"energy, power, grid, electric, transaction",16,2018.636,3_energy_power_grid_electricity
+4,"bitcoin, cryptocurrencies, transactions, transaction, ethereum",7,2018.636,4_bitcoin_cryptocurrency_ethereum_transa...
+5,"vehicle, vehicles, vehicular, internet vehicles, scheme",9,2018.636,5_vehicles_vehicle_vehicular_location
+6,"urban, mobility, simulated, position, micro",1,2018.636,6_cities_city_smart city_smart cities
+7,"construction, bim, digitalisation, project, relationships",2,2018.636,7_construction_project_bim_engineering
+8,"contract, smart contract, code, ethereum, programming",3,2018.636,8_contract_vulnerability_vulnerabilities...
+10,"interconnection, machines, centered, order solve, put forward",1,2018.636,10_travel_cultural_customer_experiences
+-1,"data sharing, city, construction, block chain, block",54,2019.545,-1_voting_quantum_news_construction
+0,"financial, scheme, supply, devices, manufacturing",408,2019.545,0_supply_financial_supply chain_scheme
+1,"medical, health, healthcare, care, medical data",60,2019.545,1_healthcare_medical_health_care
+2,"food, agriculture, de, supply, supply chain",36,2019.545,2_food_agriculture_supply_supply chain
+3,"energy, power, grid, electricity, trading",36,2019.545,3_energy_power_grid_electricity
+4,"bitcoin, ethereum, cryptocurrency, price, financial",11,2019.545,4_bitcoin_cryptocurrency_ethereum_transa...
+5,"vehicle, vehicles, vehicular, driving, location",12,2019.545,5_vehicles_vehicle_vehicular_location
+6,"city, smart city, cities, urban, smart cities",7,2019.545,6_cities_city_smart city_smart cities
+7,"construction, bim, digital technologies, projects, project",3,2019.545,7_construction_project_bim_engineering
+8,"contract, sc, smart contract, vulnerabilities, code",3,2019.545,8_contract_vulnerability_vulnerabilities...
+10,"travel, creation, consumer, function, recommendation",3,2019.545,10_travel_cultural_customer_experiences
+11,"section, uav, drones, air, share",4,2019.545,11_uav_drones_data sharing_scheme
+-1,"voting, gas, quantum, block, cross border",70,2020.455,-1_voting_quantum_news_construction
+0,"financial, supply, scheme, supply chain, devices",549,2020.455,0_supply_financial_supply chain_scheme
+1,"healthcare, health, medical, covid, care",97,2020.455,1_healthcare_medical_health_care
+2,"food, agriculture, supply, production, supply chain",49,2020.455,2_food_agriculture_supply_supply chain
+3,"energy, power, grid, smart grid, electricity",62,2020.455,3_energy_power_grid_electricity
+4,"bitcoin, ethereum, fraud, cryptocurrency, cryptocurrencies",13,2020.455,4_bitcoin_cryptocurrency_ethereum_transa...
+5,"vehicles, vehicle, vehicular, internet vehicles, location",20,2020.455,5_vehicles_vehicle_vehicular_location
+6,"city, smart city, cities, smart cities, mobility",11,2020.455,6_cities_city_smart city_smart cities
+7,"construction, project, bim, life cycle, engineering",9,2020.455,7_construction_project_bim_engineering
+8,"contract, smart contract, vulnerabilities, vulnerability, classification",4,2020.455,8_contract_vulnerability_vulnerabilities...
+9,"metaverse, concept, new challenges, hot, standardization",1,2020.455,9_metaverse_immersive_fashion_reality
+10,"function, experience, rural, travel, impacts",4,2020.455,10_travel_cultural_customer_experiences
+11,"drones, uav, scheme, privacy protection, enabled",10,2020.455,11_uav_drones_data sharing_scheme
+-1,"news, quantum, bim, resources, attack",77,2021.364,-1_voting_quantum_news_construction
+0,"financial, supply, scheme, supply chain, education",682,2021.364,0_supply_financial_supply chain_scheme
+1,"healthcare, medical, health, care, covid",97,2021.364,1_healthcare_medical_health_care
+2,"food, agriculture, supply, supply chain, products",57,2021.364,2_food_agriculture_supply_supply chain
+3,"energy, power, grid, electricity, smart grid",56,2021.364,3_energy_power_grid_electricity
+4,"cryptocurrency, bitcoin, cryptocurrencies, transactions, transaction",16,2021.364,4_bitcoin_cryptocurrency_ethereum_transa...
+5,"vehicles, vehicle, vehicular, location, internet vehicles",23,2021.364,5_vehicles_vehicle_vehicular_location
+6,"cities, city, smart city, smart cities, urban",13,2021.364,6_cities_city_smart city_smart cities
+7,"construction, digital twin, bim, twin, bd",11,2021.364,7_construction_project_bim_engineering
+8,"vulnerability, contract, vulnerabilities, smart contract, code",7,2021.364,8_contract_vulnerability_vulnerabilities...
+9,"metaverse, immersive, reality, previous, 2021",9,2021.364,9_metaverse_immersive_fashion_reality
+10,"travel, cultural, customer, online, digital technologies",5,2021.364,10_travel_cultural_customer_experiences
+11,"uav, drones, recognition, delivery, target",4,2021.364,11_uav_drones_data sharing_scheme
+-1,"voting, construction, media, quantum, protocol",81,2022.273,-1_voting_quantum_news_construction
+0,"supply, supply chain, financial, scheme, devices",752,2022.273,0_supply_financial_supply chain_scheme
+1,"healthcare, medical, health, care, records",128,2022.273,1_healthcare_medical_health_care
+2,"food, agriculture, supply, supply chain, production",56,2022.273,2_food_agriculture_supply_supply chain
+3,"energy, power, grid, carbon, electric",51,2022.273,3_energy_power_grid_electricity
+4,"bitcoin, cryptocurrency, ethereum, transaction, transactions",26,2022.273,4_bitcoin_cryptocurrency_ethereum_transa...
+5,"vehicles, vehicle, internet vehicles, location, trajectory",14,2022.273,5_vehicles_vehicle_vehicular_location
+6,"cities, urban, city, smart cities, smart city",17,2022.273,6_cities_city_smart city_smart cities
+7,"construction, bim, project, water, engineering",13,2022.273,7_construction_project_bim_engineering
+8,"vulnerability, contract, vulnerabilities, smart contract, code",10,2022.273,8_contract_vulnerability_vulnerabilities...
+9,"metaverse, semantic, immersive, identity, 3d",14,2022.273,9_metaverse_immersive_fashion_reality
+10,"cultural, travel, above, elements, customer",5,2022.273,10_travel_cultural_customer_experiences
+11,"uav, drones, data sharing, spectrum, vehicles",7,2022.273,11_uav_drones_data sharing_scheme
+-1,"news, scientific, voting, data integration, compliance",63,2023.182,-1_voting_quantum_news_construction
+0,"supply, financial, supply chain, scheme, transformation",766,2023.182,0_supply_financial_supply chain_scheme
+1,"healthcare, medical, health, medical data, records",92,2023.182,1_healthcare_medical_health_care
+2,"food, agriculture, supply, supply chain, production",70,2023.182,2_food_agriculture_supply_supply chain
+3,"energy, power, grid, electricity, trading",47,2023.182,3_energy_power_grid_electricity
+4,"bitcoin, transactions, financial, transaction, fraud",20,2023.182,4_bitcoin_cryptocurrency_ethereum_transa...
+5,"vehicles, vehicle, traffic, vehicular, internet vehicles",18,2023.182,5_vehicles_vehicle_vehicular_location
+6,"cities, city, smart cities, urban, smart city",16,2023.182,6_cities_city_smart city_smart cities
+7,"construction, bim, project, engineering, reality",19,2023.182,7_construction_project_bim_engineering
+8,"vulnerabilities, vulnerability, contract, code, smart contract",5,2023.182,8_contract_vulnerability_vulnerabilities...
+9,"metaverse, reality, immersive, qos, thinking",10,2023.182,9_metaverse_immersive_fashion_reality
+10,"travel, experiences, customer, reality, trends",8,2023.182,10_travel_cultural_customer_experiences
+11,"drones, demonstrating, authorities, validated, differential privacy",1,2023.182,11_uav_drones_data sharing_scheme
+-1,"quantum, predictive analytics, innovation, proof, news",48,2024.091,-1_voting_quantum_news_construction
+0,"supply, supply chain, financial, innovation, sustainable",493,2024.091,0_supply_financial_supply chain_scheme
+1,"healthcare, medical, health, care, medical data",68,2024.091,1_healthcare_medical_health_care
+2,"food, agriculture, supply, supply chain, production",67,2024.091,2_food_agriculture_supply_supply chain
+3,"energy, power, grid, smart grid, renewable",25,2024.091,3_energy_power_grid_electricity
+4,"fraud, ethereum, graph, transaction, transactions",13,2024.091,4_bitcoin_cryptocurrency_ethereum_transa...
+5,"vehicles, vehicle, location, vehicular, anonymity",11,2024.091,5_vehicles_vehicle_vehicular_location
+6,"cities, urban, smart cities, city, smart city",16,2024.091,6_cities_city_smart city_smart cities
+7,"construction, project, bim, visualization, engineering",10,2024.091,7_construction_project_bim_engineering
+8,"contract, vulnerability, vulnerabilities, smart contract, code",9,2024.091,8_contract_vulnerability_vulnerabilities...
+9,"metaverse, fashion, immersive, economy, traffic",5,2024.091,9_metaverse_immersive_fashion_reality
+10,"travel, customer, marketing, sustainable, sustainability",9,2024.091,10_travel_cultural_customer_experiences
+11,"uav, drones, data sharing, air, protocol",5,2024.091,11_uav_drones_data sharing_scheme

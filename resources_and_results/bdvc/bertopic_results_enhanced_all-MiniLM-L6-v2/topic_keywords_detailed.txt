@@ -1,0 +1,76 @@
+ENHANCED TOPIC MODELING RESULTS
+================================================================================
+Corpus: 2123 papers
+Topics: 2
+Parameters: eom clustering, min_size=15
+================================================================================
+
+
+TOPIC 0 (1974 papers, 93.0%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. transformation                 (score: 0.0312)
+   2. power                          (score: 0.0309)
+   3. project                        (score: 0.0304)
+   4. data management                (score: 0.0289)
+   5. twin                           (score: 0.0224)
+   6. digital twin                   (score: 0.0213)
+   7. strategies                     (score: 0.0208)
+   8. components                     (score: 0.0207)
+   9. digital transformation         (score: 0.0203)
+  10. strategy                       (score: 0.0187)
+
+Representative Papers:
+  • [1.000] DataOps for Societal Intelligence: a Data Pipeline for Labor Market Skills Extraction and Matching...
+  • [1.000] Research on the Influencing Factors of Energy Big Data Value Based on DEMATEL-ISM Model...
+  • [1.000] A Comprehensive Value Assessment Method for Energy Big Data Based on Data Value Chain...
+  • [1.000] Comprehensive Energy Data Business Model Based on Business Canvas...
+  • [1.000] Business Model of Energy Big Data Service Based on Business Canvas Theory...
+
+
+TOPIC 1 (98 papers, 4.6%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. agricultural                   (score: 0.2333)
+   2. agriculture                    (score: 0.2320)
+   3. farming                        (score: 0.1039)
+   4. agri                           (score: 0.0832)
+   5. farm                           (score: 0.0677)
+   6. smart farming                  (score: 0.0560)
+   7. climate                        (score: 0.0493)
+   8. agri food                      (score: 0.0482)
+   9. food value                     (score: 0.0425)
+  10. waste                          (score: 0.0390)
+
+Representative Papers:
+  • [0.137] Digitizing Grocery Retailing: The Role of Emerging Technologies in the Value Chain...
+  • [0.234] Risk Assessment Algorithm for Agricultural Value Chain Financing in Coastal Areas Based on HMM Model...
+  • [0.163] Intelligent optimal lifecycle planning in agricultural products supply chains using cloud computing ...
+  • [0.147] Establishing the optimal blocks' order in SO-PLS: Stepwise SO-PLS and alternative formulations...
+  • [0.112] A DF-LCA Modeling and Evaluation Case Study on an Agricultural Pests and Diseases Knowledge Graph Ba...
+
+
+TOPIC 2 (51 papers, 2.4%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. twin                           (score: 0.1767)
+   2. digital twin                   (score: 0.1644)
+   3. integrity                      (score: 0.1432)
+   4. preserving                     (score: 0.1064)
+   5. privacy preserving             (score: 0.1013)
+   6. medical                        (score: 0.0956)
+   7. data management                (score: 0.0830)
+   8. medical data                   (score: 0.0825)
+   9. consensus                      (score: 0.0702)
+  10. cycle data                     (score: 0.0682)
+
+Representative Papers:
+  • [0.200] Key technologies of intelligent interpretation cloud platform for coal mine logging...
+  • [0.256] Technology and practice of intelligent governance for financial data security...
+  • [0.180] Qr-code enabled product traceability system: A big data perspective...
+  • [0.147] A framework for big data driven product traceability system...
+  • [0.166] Analytics and Blockchain for Data Integrity in the Pharmaceuticals Industry...
+

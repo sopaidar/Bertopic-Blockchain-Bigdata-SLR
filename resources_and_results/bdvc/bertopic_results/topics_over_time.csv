@@ -1,0 +1,157 @@
+Topic,Words,Frequency,Timestamp,Name
+-1,"data, big, big data, business, management",40,2014.989,-1_data_big_big data_management
+0,"data, processing, big, big data, time",19,2014.989,0_data_big_big data_processing
+1,"privacy, security, data, business, concepts",7,2014.989,1_security_privacy_data_data security
+2,"manufacturing, industrial, internet, 40, revolution",4,2014.989,2_manufacturing_industry_40_industry 40
+3,"value, value chain, chain, big, big data",2,2014.989,3_value_digital_chain_innovation
+4,"small, agriculture, among, services, innovations",2,2014.989,4_agriculture_food_chain_value
+5,"failure, equipment, health, events, models",2,2014.989,5_prediction_learning_data_degradation
+7,"health, care, patient, clinical, data quality",3,2014.989,7_healthcare_health_clinical_data
+8,"organizations, data, where, new, they",2,2014.989,8_data_open_open data_policy
+9,"power, energy, consumption, systems, data",3,2014.989,9_energy_power_data_value
+11,"science, data science, experience, academic, data",3,2014.989,11_science_data science_education_data
+12,"bim, papers, building, construction, green",1,2014.989,12_construction_bim_building_project
+-1,"data, big, big data, information, quality",54,2015.917,-1_data_big_big data_management
+0,"data, storage, big, big data, system",20,2015.917,0_data_big_big data_processing
+1,"security, privacy, data, access, cloud",9,2015.917,1_security_privacy_data_data security
+2,"40, industry, industry 40, manufacturing, integration",5,2015.917,2_manufacturing_industry_40_industry 40
+3,"marketing, driving, strategy, information, factors",4,2015.917,3_value_digital_chain_innovation
+4,"food, consumers, sector, technologies, water",1,2015.917,4_agriculture_food_chain_value
+5,"gas, oil, operators, operations, customer",1,2015.917,5_prediction_learning_data_degradation
+7,"clinical, healthcare, health, selected, patient",4,2015.917,7_healthcare_health_clinical_data
+8,"linked, data, open, open data, value",5,2015.917,8_data_open_open data_policy
+9,"energy, simulation, control, center, power",1,2015.917,9_energy_power_data_value
+11,"science, data science, data, knowledge, education",2,2015.917,11_science_data science_education_data
+12,"building, bim, construction, design, energy",2,2015.917,12_construction_bim_building_project
+13,"sharing, data sharing, data, scientific, sustainable",3,2015.917,13_data_space_scientific_science
+-1,"data, big, big data, management, lifecycle",69,2016.833,-1_data_big_big data_management
+0,"data, sensor, cloud, big, big data",16,2016.833,0_data_big_big data_processing
+1,"security, data, privacy, big, big data",12,2016.833,1_security_privacy_data_data security
+2,"manufacturing, industry, 40, industry 40, production",10,2016.833,2_manufacturing_industry_40_industry 40
+3,"value, firms, business, innovation, big",13,2016.833,3_value_digital_chain_innovation
+4,"products, marketing, platform, problems, agriculture",2,2016.833,4_agriculture_food_chain_value
+5,"maintenance, prediction, machine, equipment, failure",3,2016.833,5_prediction_learning_data_degradation
+7,"healthcare, health, clinical, data, medical",4,2016.833,7_healthcare_health_clinical_data
+8,"open, open data, data, data value, government",5,2016.833,8_data_open_open data_policy
+9,"energy, grid, smart, urban, power",4,2016.833,9_energy_power_data_value
+10,"plm, paradigm, circular, sustainability, economy",1,2016.833,10_circular_waste_environmental_sustaina...
+11,"data science, science, education, data, big",6,2016.833,11_science_data science_education_data
+12,"bim, construction, building, project, engineering",3,2016.833,12_construction_bim_building_project
+13,"data, climate, services, science, applications",7,2016.833,13_data_space_scientific_science
+-1,"data, big, big data, management, business",79,2017.75,-1_data_big_big data_management
+0,"data, big, big data, cloud, storage",26,2017.75,0_data_big_big data_processing
+1,"security, privacy, data, big, big data",14,2017.75,1_security_privacy_data_data security
+2,"40, industry 40, industry, manufacturing, companies",21,2017.75,2_manufacturing_industry_40_industry 40
+3,"value, big, strategies, chain, innovation",12,2017.75,3_value_digital_chain_innovation
+4,"food, agriculture, data, sensors, chain",8,2017.75,4_agriculture_food_chain_value
+5,"learning, data, algorithms, machine, health",4,2017.75,5_prediction_learning_data_degradation
+6,"product, twin, digital twin, digital, physical",4,2017.75,6_digital_twin_digital twin_digital twin...
+7,"healthcare, patient, health, clinical, data",6,2017.75,7_healthcare_health_clinical_data
+8,"data technologies, data, organizations, technologies, understanding",3,2017.75,8_data_open_open data_policy
+9,"energy, overall, processes, focusing, detailed",1,2017.75,9_energy_power_data_value
+11,"education, science, learning, data value chain, data",2,2017.75,11_science_data science_education_data
+12,"construction, bim, building, layer, design",3,2017.75,12_construction_bim_building_project
+-1,"data, big, big data, management, quality",77,2018.667,-1_data_big_big data_management
+0,"data, big data, big, smart, city",27,2018.667,0_data_big_big data_processing
+1,"security, privacy, data, sensitive, personal",21,2018.667,1_security_privacy_data_data security
+2,"manufacturing, industry, 40, industry 40, water",9,2018.667,2_manufacturing_industry_40_industry 40
+3,"value, business, digital, big, new",16,2018.667,3_value_digital_chain_innovation
+4,"agriculture, marketing, food, digital, case",4,2018.667,4_agriculture_food_chain_value
+5,"gas, oil, data, learning, pipeline",11,2018.667,5_prediction_learning_data_degradation
+6,"digital, twin, digital twin, dt, product",7,2018.667,6_digital_twin_digital twin_digital twin...
+7,"healthcare, health, big, big data, clinical",8,2018.667,7_healthcare_health_clinical_data
+8,"data, open, open data, public, policy",9,2018.667,8_data_open_open data_policy
+9,"building, energy, electric, platform, data quality",1,2018.667,9_energy_power_data_value
+10,"circular, waste, marketing, environmental, technologies",3,2018.667,10_circular_waste_environmental_sustaina...
+11,"science, data science, education, learning, data",6,2018.667,11_science_data science_education_data
+12,"construction, project, projects, equipment, bim",3,2018.667,12_construction_bim_building_project
+13,"data, environmental, data acquisition, services, acquisition",3,2018.667,13_data_space_scientific_science
+-1,"data, big, management, big data, chain",87,2019.583,-1_data_big_big data_management
+0,"data, big, big data, storage, processing",15,2019.583,0_data_big_big data_processing
+1,"security, privacy, data, data security, blockchain",27,2019.583,1_security_privacy_data_data security
+2,"40, industry, industry 40, manufacturing, industrial",13,2019.583,2_manufacturing_industry_40_industry 40
+3,"value, innovation, big, big data, chain",12,2019.583,3_value_digital_chain_innovation
+4,"agriculture, food, chain, value, value chain",16,2019.583,4_agriculture_food_chain_value
+5,"prediction, data, health, neural, learning",8,2019.583,5_prediction_learning_data_degradation
+6,"twin, digital, digital twin, dt, equipment",7,2019.583,6_digital_twin_digital twin_digital twin...
+7,"healthcare, health, applications, monitoring, clinical",5,2019.583,7_healthcare_health_clinical_data
+8,"data, open, public, open data, data analytics",9,2019.583,8_data_open_open data_policy
+9,"energy, power, data, electric, big data",4,2019.583,9_energy_power_data_value
+10,"technologies, circular, process, waste, high",1,2019.583,10_circular_waste_environmental_sustaina...
+11,"education, learning, science, data, computer",6,2019.583,11_science_data science_education_data
+12,"construction, building, bim, project, model",3,2019.583,12_construction_bim_building_project
+13,"3d, knowledge, data, towards, space",1,2019.583,13_data_space_scientific_science
+-1,"data, big, management, big data, quality",74,2020.5,-1_data_big_big data_management
+0,"data, big, big data, pipeline, computing",29,2020.5,0_data_big_big data_processing
+1,"privacy, data, security, blockchain, health",23,2020.5,1_security_privacy_data_data security
+2,"manufacturing, industry, 40, industry 40, cost",8,2020.5,2_manufacturing_industry_40_industry 40
+3,"value, value chain, digital, chain, big",13,2020.5,3_value_digital_chain_innovation
+4,"agriculture, food, technologies, digital, data",15,2020.5,4_agriculture_food_chain_value
+5,"gas, prediction, data, oil, failure",12,2020.5,5_prediction_learning_data_degradation
+6,"digital, twin, digital twin, digital twins, twins",8,2020.5,6_digital_twin_digital twin_digital twin...
+7,"health, data, clinical, healthcare, big data",5,2020.5,7_healthcare_health_clinical_data
+8,"open data, open, data, public, government",5,2020.5,8_data_open_open data_policy
+9,"energy, building, smart, power, data",4,2020.5,9_energy_power_data_value
+11,"science, data science, data, education, skills",7,2020.5,11_science_data science_education_data
+12,"construction, bim, cycle, project, building",3,2020.5,12_construction_bim_building_project
+13,"data, space, energy, national, full",2,2020.5,13_data_space_scientific_science
+-1,"data, big, big data, management, system",93,2021.417,-1_data_big_big data_management
+0,"data, pipelines, processing, computing, big data",27,2021.417,0_data_big_big data_processing
+1,"security, privacy, data, data security, blockchain",26,2021.417,1_security_privacy_data_data security
+2,"manufacturing, industry, 40, industry 40, industrial",21,2021.417,2_manufacturing_industry_40_industry 40
+3,"digital, value, transformation, digital transformation, innovation",21,2021.417,3_value_digital_chain_innovation
+4,"food, agriculture, digital, chain, data",14,2021.417,4_agriculture_food_chain_value
+5,"risk, degradation, prediction, fault, data",13,2021.417,5_prediction_learning_data_degradation
+6,"digital, twin, digital twin, digital twins, twins",5,2021.417,6_digital_twin_digital twin_digital twin...
+7,"healthcare, health, care, big, medical",4,2021.417,7_healthcare_health_clinical_data
+9,"energy, data, services, power, smart",7,2021.417,9_energy_power_data_value
+10,"circular, waste, economy, technologies, practices",2,2021.417,10_circular_waste_environmental_sustaina...
+11,"education, data, science, data science, governance",3,2021.417,11_science_data science_education_data
+12,"construction, bim, ai, project, building",7,2021.417,12_construction_bim_building_project
+13,"space, data, metadata, science, project",9,2021.417,13_data_space_scientific_science
+-1,"data, big, big data, value, management",86,2022.333,-1_data_big_big data_management
+0,"data, big, big data, storage, processing",29,2022.333,0_data_big_big data_processing
+1,"security, data, privacy, data security, blockchain",34,2022.333,1_security_privacy_data_data security
+2,"industry, manufacturing, 40, industry 40, production",16,2022.333,2_manufacturing_industry_40_industry 40
+3,"chain, digital, value, rules, digital transformation",7,2022.333,3_value_digital_chain_innovation
+4,"food, agriculture, chain, value, supply",15,2022.333,4_agriculture_food_chain_value
+5,"water, pipeline, learning, data, prediction",11,2022.333,5_prediction_learning_data_degradation
+6,"twin, digital, digital twin, digital twins, twins",11,2022.333,6_digital_twin_digital twin_digital twin...
+7,"healthcare, clinical, health, data, medical",11,2022.333,7_healthcare_health_clinical_data
+8,"indicators, data, datasets, public, bda",3,2022.333,8_data_open_open data_policy
+9,"energy, power, value, data, value chain",6,2022.333,9_energy_power_data_value
+10,"circular, product, digital technologies, technologies, sustainable",2,2022.333,10_circular_waste_environmental_sustaina...
+11,"education, data, science, about, data science",4,2022.333,11_science_data science_education_data
+12,"construction, bim, building, project, information",4,2022.333,12_construction_bim_building_project
+13,"test, data, testing, software, developed",2,2022.333,13_data_space_scientific_science
+-1,"data, big, big data, management, value",99,2023.25,-1_data_big_big data_management
+0,"data, big, big data, processing, city",25,2023.25,0_data_big_big data_processing
+1,"security, data, privacy, data security, protection",29,2023.25,1_security_privacy_data_data security
+2,"manufacturing, industry, 40, industry 40, production",12,2023.25,2_manufacturing_industry_40_industry 40
+3,"innovation, marketing, digital, value, big",7,2023.25,3_value_digital_chain_innovation
+4,"agriculture, food, technologies, chain, value",7,2023.25,4_agriculture_food_chain_value
+5,"degradation, learning, deep, gas, model",10,2023.25,5_prediction_learning_data_degradation
+6,"digital, twin, digital twin, digital twins, twins",14,2023.25,6_digital_twin_digital twin_digital twin...
+7,"health, patient, clinical, safety, data",5,2023.25,7_healthcare_health_clinical_data
+8,"policy, data, open, government, value",10,2023.25,8_data_open_open data_policy
+9,"energy, power, data, value, big data",15,2023.25,9_energy_power_data_value
+10,"sustainable, circular, sustainability, environmental, waste",15,2023.25,10_circular_waste_environmental_sustaina...
+12,"construction, building, bim, project, landscape",7,2023.25,12_construction_bim_building_project
+13,"data, scientific, model, science, management",5,2023.25,13_data_space_scientific_science
+-1,"data, big, big data, management, model",71,2024.167,-1_data_big_big data_management
+0,"data, processing, urban, big data, big",23,2024.167,0_data_big_big data_processing
+1,"security, privacy, data, protection, blockchain",16,2024.167,1_security_privacy_data_data security
+2,"industry, manufacturing, 40, industry 40, production",9,2024.167,2_manufacturing_industry_40_industry 40
+3,"value, innovation, digital, bda, digital transformation",14,2024.167,3_value_digital_chain_innovation
+4,"agriculture, food, technologies, ai, chain",14,2024.167,4_agriculture_food_chain_value
+5,"prediction, equipment, learning, transfer, degradation",8,2024.167,5_prediction_learning_data_degradation
+6,"digital, twin, digital twin, digital twins, twins",10,2024.167,6_digital_twin_digital twin_digital twin...
+7,"health, healthcare, ai, clinical, data",6,2024.167,7_healthcare_health_clinical_data
+8,"data, policy, governance, how, data value",6,2024.167,8_data_open_open data_policy
+9,"power, energy, data, electric, sensing",5,2024.167,9_energy_power_data_value
+10,"circular, waste, sustainability, technologies, environmental",16,2024.167,10_circular_waste_environmental_sustaina...
+11,"engineering, each, education, data, principles",1,2024.167,11_science_data science_education_data
+12,"construction, bim, building, carbon, management",4,2024.167,12_construction_bim_building_project
+13,"science, open, across, all, landscape",1,2024.167,13_data_space_scientific_science
+6,"dt, digital, twin, digital twin, physical",1,2025.083,6_digital_twin_digital twin_digital twin...
+10,"circular, digital technologies, technologies, strategies, digital",1,2025.083,10_circular_waste_environmental_sustaina...

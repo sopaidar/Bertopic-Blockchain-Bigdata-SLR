@@ -1,0 +1,148 @@
+Topic,Words,Frequency,Timestamp,Name
+-1,"data, big, big data, analytics, smart",28,2014.989,-1_data_big_big data_smart
+0,"data, smart, city, smart city, big",33,2014.989,0_data_smart_city_big
+1,"data, big, big data, government, management",15,2014.989,1_data_big_big data_government
+2,"service, level, smart city, city, security",2,2014.989,2_security_blockchain_data_privacy
+3,"education, students, universities, teaching, online",3,2014.989,3_teaching_education_students_learning
+4,"deployment, cluster, data processing, optimization, framework",1,2014.989,4_computing_network_edge_cloud
+5,"price, trend, area, understanding, public",1,2014.989,5_tourism_urban_spatial_development
+10,"ml, computational, algorithms, financial, language",1,2014.989,10_text_extraction_chinese_model
+-1,"data, big, big data, government, information",157,2015.917,-1_data_big_big data_smart
+0,"data, smart, big, big data, city",207,2015.917,0_data_smart_city_big
+1,"data, big, big data, government, public",78,2015.917,1_data_big_big data_government
+2,"privacy, security, data, information, sensitive",18,2015.917,2_security_blockchain_data_privacy
+3,"education, students, learning, teaching, big",10,2015.917,3_teaching_education_students_learning
+4,"network, data, computing, edge, cloud",12,2015.917,4_computing_network_edge_cloud
+5,"tourism, urban, population, facilities, land",6,2015.917,5_tourism_urban_spatial_development
+6,"traffic, video, visual, recognition, surveillance",3,2015.917,6_image_recognition_detection_video
+9,"logistics, supply, supply chain, chain, smart",2,2015.917,9_logistics_development_supply_chain
+11,"recommendation, information, online, projects, project",1,2015.917,11_recommendation_users_user_algorithm
+-1,"data, big, big data, smart, information",262,2016.833,-1_data_big_big data_smart
+0,"data, smart, city, big, big data",293,2016.833,0_data_smart_city_big
+1,"data, big, big data, government, public",117,2016.833,1_data_big_big data_government
+2,"security, data, privacy, blockchain, iot",32,2016.833,2_security_blockchain_data_privacy
+3,"teaching, education, students, system, learning",40,2016.833,3_teaching_education_students_learning
+4,"computing, cloud, network, edge, data",27,2016.833,4_computing_network_edge_cloud
+5,"tourism, land, management system, spatial, system",11,2016.833,5_tourism_urban_spatial_development
+6,"video, image, detection, recognition, classification",13,2016.833,6_image_recognition_detection_video
+7,"bridge, construction, reliability, model, design",5,2016.833,7_bridge_response_design_under
+9,"logistics, supply, platform, chain, development",7,2016.833,9_logistics_development_supply_chain
+10,"text, chinese, extraction, layer, english",5,2016.833,10_text_extraction_chinese_model
+11,"recommendation, semantic, users, text, applying",1,2016.833,11_recommendation_users_user_algorithm
+12,"financial, neural, model, neural network, prediction",4,2016.833,12_prediction_forecasting_model_neural
+13,"control, algorithm, neural network, neural, simulation",3,2016.833,13_control_algorithm_system_simulation
+-1,"data, big, big data, smart, system",519,2017.75,-1_data_big_big data_smart
+0,"data, smart, city, big, big data",523,2017.75,0_data_smart_city_big
+1,"data, big, big data, government, public",140,2017.75,1_data_big_big data_government
+2,"security, privacy, data, blockchain, iot",110,2017.75,2_security_blockchain_data_privacy
+3,"teaching, students, education, english, learning",64,2017.75,3_teaching_education_students_learning
+4,"computing, cloud, network, algorithm, edge",118,2017.75,4_computing_network_edge_cloud
+5,"tourism, spatial, urban, development, population",24,2017.75,5_tourism_urban_spatial_development
+6,"image, recognition, video, images, traffic",81,2017.75,6_image_recognition_detection_video
+7,"bridge, design, optimization, pattern, processing",4,2017.75,7_bridge_response_design_under
+8,"machine learning, machine, learning, ai, way",1,2017.75,8_ai_intelligence_public_artificial inte...
+9,"logistics, chain, supply, supply chain, exchange",6,2017.75,9_logistics_development_supply_chain
+10,"english, text, semantic, chinese, model",9,2017.75,10_text_extraction_chinese_model
+11,"recommendation, users, user, algorithm, collaborative",25,2017.75,11_recommendation_users_user_algorithm
+12,"neural, neural network, forecasting, prediction, model",3,2017.75,12_prediction_forecasting_model_neural
+13,"control, algorithm, system, simulation, speed",10,2017.75,13_control_algorithm_system_simulation
+-1,"data, big, smart, big data, system",424,2018.667,-1_data_big_big data_smart
+0,"data, smart, city, big, big data",438,2018.667,0_data_smart_city_big
+1,"data, big, big data, government, public",154,2018.667,1_data_big_big data_government
+2,"security, blockchain, data, privacy, smart",71,2018.667,2_security_blockchain_data_privacy
+3,"education, teaching, students, learning, universities",37,2018.667,3_teaching_education_students_learning
+4,"computing, data, edge, network, applications",60,2018.667,4_computing_network_edge_cloud
+5,"tourism, urban, spatial, development, areas",17,2018.667,5_tourism_urban_spatial_development
+6,"image, images, recognition, detection, vehicle",30,2018.667,6_image_recognition_detection_video
+7,"bridge, simulation, model, impact, structure",11,2018.667,7_bridge_response_design_under
+8,"artificial intelligence, artificial, intelligence, ai, ethical",2,2018.667,8_ai_intelligence_public_artificial inte...
+9,"logistics, chain, development, transport, supply",9,2018.667,9_logistics_development_supply_chain
+10,"documents, extraction, language, legal, model",9,2018.667,10_text_extraction_chinese_model
+11,"recommendation, users, user, news, algorithm",6,2018.667,11_recommendation_users_user_algorithm
+12,"model, prediction, forecasting, price, indicators",3,2018.667,12_prediction_forecasting_model_neural
+13,"control, vehicle, system, simulation, strategy",5,2018.667,13_control_algorithm_system_simulation
+-1,"data, big, big data, smart, development",491,2019.583,-1_data_big_big data_smart
+0,"data, smart, city, big, big data",555,2019.583,0_data_smart_city_big
+1,"data, big, big data, government, public",169,2019.583,1_data_big_big data_government
+2,"security, blockchain, data, smart, privacy",73,2019.583,2_security_blockchain_data_privacy
+3,"teaching, education, students, technology, universities",127,2019.583,3_teaching_education_students_learning
+4,"computing, network, cloud, data, iot",25,2019.583,4_computing_network_edge_cloud
+5,"tourism, urban, spatial, development, data",39,2019.583,5_tourism_urban_spatial_development
+6,"image, recognition, images, detection, algorithm",39,2019.583,6_image_recognition_detection_video
+7,"bridge, response, under, design, structure",69,2019.583,7_bridge_response_design_under
+8,"ai, intelligence, artificial, artificial intelligence, public",8,2019.583,8_ai_intelligence_public_artificial inte...
+9,"logistics, intelligent, ecommerce, chain, development",12,2019.583,9_logistics_development_supply_chain
+10,"semantic, extraction, chinese, model, text",8,2019.583,10_text_extraction_chinese_model
+11,"recommendation, users, user, information, text",6,2019.583,11_recommendation_users_user_algorithm
+12,"prediction, neural network, neural, predict, exchange",7,2019.583,12_prediction_forecasting_model_neural
+13,"control, system, state, algorithm, virtual",11,2019.583,13_control_algorithm_system_simulation
+-1,"data, big, big data, development, smart",442,2020.5,-1_data_big_big data_smart
+0,"data, smart, city, big, big data",598,2020.5,0_data_smart_city_big
+1,"data, big, big data, government, public",184,2020.5,1_data_big_big data_government
+2,"blockchain, security, data, privacy, smart",78,2020.5,2_security_blockchain_data_privacy
+3,"teaching, education, students, universities, technology",102,2020.5,3_teaching_education_students_learning
+4,"edge, computing, cloud, applications, network",17,2020.5,4_computing_network_edge_cloud
+5,"tourism, urban, spatial, development, industry",47,2020.5,5_tourism_urban_spatial_development
+6,"video, image, recognition, vehicle, detection",24,2020.5,6_image_recognition_detection_video
+7,"bridge, structure, internal, model, simulation",6,2020.5,7_bridge_response_design_under
+8,"ai, artificial intelligence, artificial, intelligence, public",7,2020.5,8_ai_intelligence_public_artificial inte...
+9,"logistics, development, ecommerce, transportation, economy",7,2020.5,9_logistics_development_supply_chain
+10,"chinese, model, recognition, text, documents",12,2020.5,10_text_extraction_chinese_model
+11,"recommendation, algorithm, users, algorithms, system",6,2020.5,11_recommendation_users_user_algorithm
+12,"prediction, model, price, neural, neural network",11,2020.5,12_prediction_forecasting_model_neural
+13,"control, algorithm, path, system, design",7,2020.5,13_control_algorithm_system_simulation
+-1,"data, big, big data, smart, development",338,2021.417,-1_data_big_big data_smart
+0,"data, smart, big, city, big data",472,2021.417,0_data_smart_city_big
+1,"data, big, big data, government, digital",148,2021.417,1_data_big_big data_government
+2,"security, blockchain, data, privacy, smart",56,2021.417,2_security_blockchain_data_privacy
+3,"students, education, teaching, training, learning",16,2021.417,3_teaching_education_students_learning
+4,"computing, network, applications, cloud, data",17,2021.417,4_computing_network_edge_cloud
+5,"tourism, urban, spatial, development, data",34,2021.417,5_tourism_urban_spatial_development
+6,"traffic, image, detection, images, recognition",6,2021.417,6_image_recognition_detection_video
+7,"construction, bridge, engineering, space, technology",1,2021.417,7_bridge_response_design_under
+8,"ai, intelligence, artificial intelligence, artificial, public",19,2021.417,8_ai_intelligence_public_artificial inte...
+9,"logistics, development, industry, intelligent, efficiency",5,2021.417,9_logistics_development_supply_chain
+10,"search, network, hybrid, algorithm, extraction",2,2021.417,10_text_extraction_chinese_model
+12,"price, economic, prediction, forecasting, variables",4,2021.417,12_prediction_forecasting_model_neural
+-1,"data, big, big data, smart, development",331,2022.333,-1_data_big_big data_smart
+0,"data, smart, big, big data, city",396,2022.333,0_data_smart_city_big
+1,"data, big, big data, digital, government",147,2022.333,1_data_big_big data_government
+2,"security, blockchain, data, privacy, iot",57,2022.333,2_security_blockchain_data_privacy
+3,"teaching, students, education, learning, universities",26,2022.333,3_teaching_education_students_learning
+4,"computing, edge, data, network, applications",12,2022.333,4_computing_network_edge_cloud
+5,"tourism, urban, spatial, development, data",28,2022.333,5_tourism_urban_spatial_development
+6,"images, image, traffic, video, features",12,2022.333,6_image_recognition_detection_video
+8,"ai, public, intelligence, artificial, artificial intelligence",13,2022.333,8_ai_intelligence_public_artificial inte...
+9,"logistics, ecommerce, smart, development, green",4,2022.333,9_logistics_development_supply_chain
+10,"logistics, graph, knowledge, industry, extraction",1,2022.333,10_text_extraction_chinese_model
+11,"recommendation, users, algorithm, service, collaborative",4,2022.333,11_recommendation_users_user_algorithm
+12,"forecasting, model, prediction, neural, models",2,2022.333,12_prediction_forecasting_model_neural
+-1,"data, big, big data, development, smart",299,2023.25,-1_data_big_big data_smart
+0,"data, smart, city, urban, cities",335,2023.25,0_data_smart_city_big
+1,"data, big, digital, big data, government",175,2023.25,1_data_big_big data_government
+2,"security, blockchain, data, privacy, smart",37,2023.25,2_security_blockchain_data_privacy
+3,"education, teaching, students, learning, educational",25,2023.25,3_teaching_education_students_learning
+4,"edge, computing, cloud, iot, network",11,2023.25,4_computing_network_edge_cloud
+5,"tourism, urban, development, spatial, rural",24,2023.25,5_tourism_urban_spatial_development
+6,"detection, image, recognition, traffic, road",9,2023.25,6_image_recognition_detection_video
+7,"bridge, design, optimization, monitoring, dynamic",1,2023.25,7_bridge_response_design_under
+8,"ai, ethical, public, artificial intelligence, intelligence",11,2023.25,8_ai_intelligence_public_artificial inte...
+9,"logistics, development, carbon, region, industry",2,2023.25,9_logistics_development_supply_chain
+10,"text, government, extraction, language, models",5,2023.25,10_text_extraction_chinese_model
+12,"forecasting, economic, prediction, models, model",5,2023.25,12_prediction_forecasting_model_neural
+13,"control, network, neural network, system, neural",1,2023.25,13_control_algorithm_system_simulation
+-1,"data, digital, development, big, big data",273,2024.167,-1_data_big_big data_smart
+0,"data, smart, urban, cities, big",228,2024.167,0_data_smart_city_big
+1,"data, big, big data, digital, public",130,2024.167,1_data_big_big data_government
+2,"security, blockchain, data, smart, privacy",31,2024.167,2_security_blockchain_data_privacy
+3,"teaching, students, education, learning, educational",9,2024.167,3_teaching_education_students_learning
+4,"computing, energy, edge, network, cloud",8,2024.167,4_computing_network_edge_cloud
+5,"tourism, spatial, urban, facilities, land",21,2024.167,5_tourism_urban_spatial_development
+6,"detection, image, realtime, traffic, vehicle",17,2024.167,6_image_recognition_detection_video
+8,"ai, governance, legal, public, power",12,2024.167,8_ai_intelligence_public_artificial inte...
+9,"logistics, nodes, transport, optimization, intelligent",2,2024.167,9_logistics_development_supply_chain
+10,"standards, governance, classification, indicators, positive",1,2024.167,10_text_extraction_chinese_model
+12,"forecasting, models, price, period, prediction",5,2024.167,12_prediction_forecasting_model_neural
+-1,"digital technologies, conceptual, digital, elements, technologies",1,2025.083,-1_data_big_big data_smart
+0,"energy, machine, learning, intelligence, hybrid",1,2025.083,0_data_smart_city_big
+8,"ai, tourism, how, ethical, help",1,2025.083,8_ai_intelligence_public_artificial inte...

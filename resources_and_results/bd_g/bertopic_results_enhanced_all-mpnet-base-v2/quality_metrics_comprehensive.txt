@@ -1,0 +1,59 @@
+COMPREHENSIVE QUALITY EVALUATION
+================================================================================
+
+CORPUS STATISTICS
+--------------------------------------------------------------------------------
+Total papers: 11329
+Topics discovered: 9
+Outliers: 3050 (26.9%)
+
+QUALITY METRICS
+--------------------------------------------------------------------------------
+Metric                         Value           Quality              Target
+--------------------------------------------------------------------------------
+Coherence                      1.0000          EXCELLENT            >0.5
+Topic Diversity                0.8333          GOOD                 >0.7
+Silhouette Score               0.0472          NEEDS IMPROVEMENT    >0.3
+Coverage (1-outliers)          0.7308          ACCEPTABLE           >0.85
+Balance (1/(1+CV))             0.3999          NEEDS IMPROVEMENT    CV<1.0
+Inter-topic Distance           0.5164          EXCELLENT            >0.25
+
+================================================================================
+INTERPRETATION GUIDE
+================================================================================
+EXCELLENT: All primary metrics in excellent range
+GOOD: Most metrics good, minor improvements possible
+ACCEPTABLE: Functional but could benefit from tuning
+NEEDS IMPROVEMENT: Consider adjusting parameters
+
+================================================================================
+OVERALL ASSESSMENT
+================================================================================
+Overall Quality Score: 7.95/10
+
+✅ GOOD: Solid results suitable for analysis
+
+📊 Adaptive Parameters (for 11329 papers):
+   - Min topic size: 50
+   - UMAP neighbors: 75
+   - UMAP components: 8
+   - Max features: 2500
+   - Cluster method: eom
+   - N-gram range: (1, 2)
+
+
+📊 First pass complete:
+   - Topics found: 24
+   - Outliers: 26.9%
+
+🔄 Stage 1: Outlier reduction...
+   Reducing to 15 topics...
+   After Stage 1: 26.9% outliers
+
+🔄 Stage 2: Further reduction...
+   Reducing to 10 topics...
+   After Stage 2: 26.9% outliers
+
+✅ Training complete:
+   - Final topics: 9
+   - Final outliers: 26.9%

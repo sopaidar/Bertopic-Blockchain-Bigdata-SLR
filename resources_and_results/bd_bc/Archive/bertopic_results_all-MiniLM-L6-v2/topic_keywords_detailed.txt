@@ -1,0 +1,145 @@
+ENHANCED TOPIC MODELING RESULTS
+================================================================================
+Corpus: 6536 papers
+Topics: 6
+Parameters: eom clustering, min_size=30
+================================================================================
+
+
+TOPIC 0 (3601 papers, 55.1%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. financial                      (score: 0.0314)
+   2. scheme                         (score: 0.0279)
+   3. distributed                    (score: 0.0248)
+   4. food                           (score: 0.0212)
+   5. algorithm                      (score: 0.0207)
+   6. consensus                      (score: 0.0196)
+   7. traceability                   (score: 0.0190)
+   8. trust                          (score: 0.0185)
+   9. problem                        (score: 0.0180)
+  10. block                          (score: 0.0163)
+
+Representative Papers:
+  • [1.000] Method-Level Test-to-Code Traceability Link Construction by Semantic Correlation Learning...
+  • [1.000] An Intelligent IoT-Based System Design for Controlling and Monitoring Greenhouse Temperature...
+  • [1.000] The Impact of Artificial Intelligence and Blockchain on the Accounting Profession...
+  • [1.000] A Survey on Information Communication Technologies in Modern Demand-Side Management for Smart Grids:...
+  • [1.000] A VMD and LSTM Based Hybrid Model of Load Forecasting for Power Grid Security...
+
+
+TOPIC 1 (882 papers, 13.5%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. supply chain                   (score: 0.0752)
+   2. sustainability                 (score: 0.0523)
+   3. digital transformation         (score: 0.0493)
+   4. logistics                      (score: 0.0469)
+   5. digital technologies           (score: 0.0427)
+   6. enterprises                    (score: 0.0357)
+   7. chains                         (score: 0.0293)
+   8. industry technologies          (score: 0.0289)
+   9. supply chains                  (score: 0.0282)
+  10. green                          (score: 0.0270)
+
+Representative Papers:
+  • [0.595] Digitalization in Shipping Industry: Embracing Industry 4.0 Technologies in the Sultanate of Oman...
+  • [0.681] Personal Data Privacy Challenges of the Fourth Industrial Revolution...
+  • [0.685] Enabling Product Circularity Through Big Data Analytics and Digitalization...
+  • [0.749] A journey of WEB and Blockchain towards the Industry 4.0: An Overview...
+  • [0.857] Using AI and Blockchain in Case of Algorithm Regulation...
+
+
+TOPIC 2 (582 papers, 8.9%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. healthcare                     (score: 0.1614)
+   2. medical                        (score: 0.1424)
+   3. patient                        (score: 0.0704)
+   4. patients                       (score: 0.0587)
+   5. care                           (score: 0.0545)
+   6. medical data                   (score: 0.0470)
+   7. records                        (score: 0.0469)
+   8. health care                    (score: 0.0303)
+   9. health data                    (score: 0.0300)
+  10. clinical                       (score: 0.0286)
+
+Representative Papers:
+  • [0.131] Asynchronous Blockchain-based Privacy-preserving Training Framework for Disease Diagnosis...
+  • [0.134] Distributed Data Vending on Blockchain...
+  • [0.135] Advancing Medical Innovation Through Blockchain-Secured Federated Learning for Smart Health...
+  • [0.137] Blockchain-Enabled Contextual Online Learning Under Local Differential Privacy for Coronary Heart Di...
+  • [0.245] Survey on Privacy-Preserving Medical Image Analysis with Big Data and Blockchain using ML and DL...
+
+
+TOPIC 3 (508 papers, 7.8%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. proceedings contain            (score: 0.0716)
+   2. proceedings                    (score: 0.0705)
+   3. papers                         (score: 0.0667)
+   4. detection                      (score: 0.0656)
+   5. teaching                       (score: 0.0586)
+   6. algorithm                      (score: 0.0470)
+   7. conference                     (score: 0.0461)
+   8. focus conference               (score: 0.0446)
+   9. special focus                  (score: 0.0446)
+  10. topics include                 (score: 0.0445)
+
+Representative Papers:
+  • [0.342] LGMamba: Large-Scale ALS Point Cloud Semantic Segmentation With Local and Global State-Space Model...
+  • [0.555] Localization of Inpainting Forgery With Feature Enhancement Network...
+  • [0.541] The Utility of Standards and Good Practice Guidelines for Records Professionals: comparing apples, o...
+  • [0.577] Construction of a Decentralized Management System Based on Blockchain Technology...
+  • [0.698] A Novel Public Sentiment Analysis Method Based on an Isomerism Learning Model via Multiphase Process...
+
+
+TOPIC 4 (217 papers, 3.3%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. federated                      (score: 0.1586)
+   2. federated learning             (score: 0.1441)
+   3. fl                             (score: 0.1356)
+   4. machine learning               (score: 0.0572)
+   5. distributed                    (score: 0.0465)
+   6. accuracy                       (score: 0.0444)
+   7. aggregation                    (score: 0.0429)
+   8. preserving                     (score: 0.0408)
+   9. privacy protection             (score: 0.0345)
+  10. clients                        (score: 0.0334)
+
+Representative Papers:
+  • [0.198] Collaborative Sampling for Partial Multi-Dimensional Value Collection Under Local Differential Priva...
+  • [0.230] A Blockchain-Powered Decentralized and Secure Computing Paradigm...
+  • [0.207] CoBC: A Blockchain-Based Collaborative Inference System for Internet of Things...
+  • [0.147] Application of Federated Learning in Industrial Internet with Device Identifier...
+  • [0.251] Privacy-Preserving Techniques for Protecting Large-Scale Data of Cyber-Physical Systems...
+
+
+TOPIC 5 (43 papers, 0.7%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. libraries                      (score: 0.2992)
+   2. 3d                             (score: 0.1112)
+   3. innovative technologies        (score: 0.0876)
+   4. cultural                       (score: 0.0737)
+   5. virtual reality                (score: 0.0730)
+   6. 2021                           (score: 0.0678)
+   7. offline                        (score: 0.0633)
+   8. articles                       (score: 0.0628)
+   9. discipline                     (score: 0.0624)
+  10. nfts                           (score: 0.0612)
+
+Representative Papers:
+  • [0.790] Beyond and beneath the Metaverse dazzle: The interplay of VR and blockchain-based social exchanges a...
+  • [0.807] Research on Library Information Security Based on the Innovation Assistant System of Wanfang (STADS)...
+  • [0.810] Answering the Questions of the Times in Library Science—A Review of the Symposium on “Inheritance an...
+  • [0.810] Future Prospect of Library and Information Science in China in the Context of New Liberal Arts...
+  • [0.810] Seeking the Treasure of Knowledge:Library Resource Construction and Knowledge Organization in the Di...
+

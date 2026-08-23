@@ -1,0 +1,80 @@
+Topic,Words,Frequency,Timestamp,Name
+0,"ideal, datasets, content, mechanism, feedback",2,2014.99,0_supply chain_financial_scheme_food
+-1,"abstract, publication, professional, available, complete",1,2015.909,-1_voting_accuracy_water_mechanism
+0,"trusted, credit, publication, products, presents",8,2015.909,0_supply chain_financial_scheme_food
+1,"medical, records, providers, blockchain big, healthcare",2,2015.909,1_healthcare_medical_health_patient
+2,"contain, papers, include, encrypted, attack",3,2015.909,2_contain_papers_include_detection
+-1,"data protection, personal data, gdpr, law, consider",4,2016.818,-1_voting_accuracy_water_mechanism
+0,"bitcoin, devices, hadoop, financial, provenance",53,2016.818,0_supply chain_financial_scheme_food
+1,"medical, health, patient, healthcare, health data",6,2016.818,1_healthcare_medical_health_patient
+2,"contain, papers, include, detection, conference",9,2016.818,2_contain_papers_include_detection
+3,"urban, transaction, electricity, peer, grid",5,2016.818,3_grid_carbon_electricity_trading
+5,"promising, educational, education, know, applies",1,2016.818,5_education_teaching_educational_student...
+-1,"spectrum, cps, parallel, voting, accuracy",41,2017.727,-1_voting_accuracy_water_mechanism
+0,"transaction, financial, scheme, block, bitcoin",210,2017.727,0_supply chain_financial_scheme_food
+1,"medical, healthcare, health, medical data, disease",24,2017.727,1_healthcare_medical_health_patient
+2,"contain, papers, include, detection, conference",30,2017.727,2_contain_papers_include_detection
+3,"electricity, grid, smart grid, grids, trading",8,2017.727,3_grid_carbon_electricity_trading
+4,"learning models, learning algorithms, linear, central, server",1,2017.727,4_federated_federated learning_fl_traini...
+5,"education, educational, professional, teaching, skills",4,2017.727,5_education_teaching_educational_student...
+-1,"voting, re, devices, there, some",37,2018.636,-1_voting_accuracy_water_mechanism
+0,"financial, transaction, block, scheme, supply chain",298,2018.636,0_supply chain_financial_scheme_food
+1,"healthcare, medical, health, patient, records",44,2018.636,1_healthcare_medical_health_patient
+2,"contain, papers, include, detection, conference",32,2018.636,2_contain_papers_include_detection
+3,"grid, power system, transaction, smart grid, trading",15,2018.636,3_grid_carbon_electricity_trading
+4,"federated, fl, federated learning, training, byzantine",8,2018.636,4_federated_federated learning_fl_traini...
+5,"education, teaching, students, educational, higher",8,2018.636,5_education_teaching_educational_student...
+7,"tourism, interconnection, points, centered, order solve",1,2018.636,7_tourism_travel_cultural_customer
+-1,"bitcoin, spectrum, attacks, asset, data sharing",51,2019.545,-1_voting_accuracy_water_mechanism
+0,"supply chain, financial, scheme, mechanism, devices",426,2019.545,0_supply chain_financial_scheme_food
+1,"medical, health, healthcare, patient, care",60,2019.545,1_healthcare_medical_health_patient
+2,"contain, papers, include, detection, conference",42,2019.545,2_contain_papers_include_detection
+3,"grid, carbon, trading, electricity, power grid",37,2019.545,3_grid_carbon_electricity_trading
+4,"federated, training, federated learning, local, fl",9,2019.545,4_federated_federated learning_fl_traini...
+5,"education, educational, students, teaching, high quality",10,2019.545,5_education_teaching_educational_student...
+7,"tourism, travel, creation, consumer, co",2,2019.545,7_tourism_travel_cultural_customer
+-1,"voting, block, block chain, oil, oil gas",63,2020.455,-1_voting_accuracy_water_mechanism
+0,"financial, supply chain, scheme, transaction, devices",569,2020.455,0_supply chain_financial_scheme_food
+1,"healthcare, health, medical, care, patient",98,2020.455,1_healthcare_medical_health_patient
+2,"contain, papers, include, detection, conference",53,2020.455,2_contain_papers_include_detection
+3,"grid, carbon, electricity, power grid, smart grid",57,2020.455,3_grid_carbon_electricity_trading
+4,"federated, federated learning, fl, training, local",22,2020.455,4_federated_federated learning_fl_traini...
+5,"education, teaching, educational, students, resources",32,2020.455,5_education_teaching_educational_student...
+6,"point, concept, new challenges, hot, standardization",1,2020.455,6_immersive_physical_semantic_experience...
+7,"tourism, travel, rural, impacts, data blockchain",4,2020.455,7_tourism_travel_cultural_customer
+-1,"water, accuracy, mechanism, prediction, some",70,2021.364,-1_voting_accuracy_water_mechanism
+0,"financial, supply chain, scheme, food, transaction",687,2021.364,0_supply chain_financial_scheme_food
+1,"healthcare, medical, health, patient, care",94,2021.364,1_healthcare_medical_health_patient
+2,"contain, papers, detection, include, conference",61,2021.364,2_contain_papers_include_detection
+3,"grid, carbon, electricity, smart grid, trading",55,2021.364,3_grid_carbon_electricity_trading
+4,"federated, federated learning, fl, training, local",34,2021.364,4_federated_federated learning_fl_traini...
+5,"education, teaching, educational, students, campus",38,2021.364,5_education_teaching_educational_student...
+6,"immersive, tools, concept, experiences, 2021",12,2021.364,6_immersive_physical_semantic_experience...
+7,"tourism, travel, cultural, customer, digital technologies",6,2021.364,7_tourism_travel_cultural_customer
+-1,"water, voting, prediction, mechanism, accuracy",77,2022.273,-1_voting_accuracy_water_mechanism
+0,"supply chain, financial, scheme, food, transaction",765,2022.273,0_supply chain_financial_scheme_food
+1,"healthcare, medical, health, patient, care",114,2022.273,1_healthcare_medical_health_patient
+2,"contain, papers, detection, include, conference",68,2022.273,2_contain_papers_include_detection
+3,"carbon, grid, electricity, trading, renewable",47,2022.273,3_grid_carbon_electricity_trading
+4,"federated, federated learning, fl, training, local",48,2022.273,4_federated_federated learning_fl_traini...
+5,"education, teaching, educational, students, higher",33,2022.273,5_education_teaching_educational_student...
+6,"semantic, physical, immersive, tools, 3d",18,2022.273,6_immersive_physical_semantic_experience...
+7,"tourism, cultural, travel, above, data blockchain",4,2022.273,7_tourism_travel_cultural_customer
+-1,"accuracy, voting, biometric, transaction, memory",74,2023.182,-1_voting_accuracy_water_mechanism
+0,"supply chain, financial, scheme, food, digital transformation",804,2023.182,0_supply chain_financial_scheme_food
+1,"healthcare, medical, health, patient, medical data",87,2023.182,1_healthcare_medical_health_patient
+2,"contain, detection, papers, include, conference",44,2023.182,2_contain_papers_include_detection
+3,"carbon, grid, trading, electricity, power grid",45,2023.182,3_grid_carbon_electricity_trading
+4,"federated, federated learning, fl, training, aggregation",36,2023.182,4_federated_federated learning_fl_traini...
+5,"education, educational, teaching, students, student",23,2023.182,5_education_teaching_educational_student...
+6,"physical, immersive, devices, nfts, experiences",14,2023.182,6_immersive_physical_semantic_experience...
+7,"tourism, travel, experiences, customer, operational efficiency",8,2023.182,7_tourism_travel_cultural_customer
+-1,"decision making, training, proposes, designed, accuracy",40,2024.091,-1_voting_accuracy_water_mechanism
+0,"supply chain, financial, food, digital transformation, scheme",557,2024.091,0_supply chain_financial_scheme_food
+1,"healthcare, medical, health, patient, care",69,2024.091,1_healthcare_medical_health_patient
+2,"contain, papers, detection, include, conference",22,2024.091,2_contain_papers_include_detection
+3,"carbon, grid, renewable, smart grid, renewable energy",27,2024.091,3_grid_carbon_electricity_trading
+4,"fl, federated, federated learning, training, local",35,2024.091,4_federated_federated learning_fl_traini...
+5,"education, teaching, educational, students, program",15,2024.091,5_education_teaching_educational_student...
+6,"traffic, experiences, physical, identities, commerce",5,2024.091,6_immersive_physical_semantic_experience...
+7,"tourism, travel, cryptocurrencies, customer, experiences",9,2024.091,7_tourism_travel_cultural_customer

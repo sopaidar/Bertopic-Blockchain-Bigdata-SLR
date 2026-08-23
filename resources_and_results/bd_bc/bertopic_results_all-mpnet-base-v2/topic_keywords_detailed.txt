@@ -1,0 +1,283 @@
+ENHANCED TOPIC MODELING RESULTS
+================================================================================
+Corpus: 6536 papers
+Topics: 12
+Parameters: eom clustering, min_size=30
+================================================================================
+
+
+TOPIC 0 (4218 papers, 64.5%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. supply                         (score: 0.0189)
+   2. financial                      (score: 0.0183)
+   3. supply chain                   (score: 0.0164)
+   4. scheme                         (score: 0.0157)
+   5. devices                        (score: 0.0133)
+   6. transformation                 (score: 0.0122)
+   7. manufacturing                  (score: 0.0121)
+   8. transaction                    (score: 0.0110)
+   9. innovation                     (score: 0.0107)
+  10. logistics                      (score: 0.0107)
+
+Representative Papers:
+  • [1.000] A Model Value Transfer Incentive Mechanism for Federated Learning With Smart Contracts in AIoT...
+  • [1.000] A Survey on Integrity Auditing for Data Storage in the Cloud: From Single Copy to Multiple Replicas...
+  • [1.000] Blockchain-Based Dynamic Provable Data Possession for Smart Cities...
+  • [1.000] A Survey on Industry 4.0 for the Oil and Gas Industry: Upstream Sector...
+  • [1.000] A Novel Rank Learning Based No-Reference Image Quality Assessment Method...
+
+
+TOPIC 1 (620 papers, 9.5%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. healthcare                     (score: 0.1215)
+   2. medical                        (score: 0.1071)
+   3. health                         (score: 0.0908)
+   4. care                           (score: 0.0416)
+   5. medical data                   (score: 0.0376)
+   6. records                        (score: 0.0347)
+   7. covid                          (score: 0.0285)
+   8. covid 19                       (score: 0.0280)
+   9. 19                             (score: 0.0278)
+  10. electronic                     (score: 0.0218)
+
+Representative Papers:
+  • [0.756] A novel architecture for enhancing Electronic Health Record interoperability: A Blockchain-based app...
+  • [0.840] Blockchain-based Secure Storage System for Medical Image Data...
+  • [0.850] Block Chain Based Internet of Medical Things for Uninterrupted, Ubiquitous, User-Friendly, Unflappab...
+  • [0.859] Cybersecurity, Information Assurance, and Big Data Based on Blockchain...
+  • [0.871] Blockchain-IoT Healthcare Applications and Trends: A Review...
+
+
+TOPIC 2 (352 papers, 5.4%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. food                           (score: 0.1450)
+   2. agriculture                    (score: 0.0931)
+   3. supply                         (score: 0.0589)
+   4. supply chain                   (score: 0.0502)
+   5. production                     (score: 0.0466)
+   6. products                       (score: 0.0385)
+   7. sustainable                    (score: 0.0278)
+   8. sector                         (score: 0.0248)
+   9. product                        (score: 0.0234)
+  10. chains                         (score: 0.0218)
+
+Representative Papers:
+  • [0.515] A Framework for Next Generation Agricultural Marketing System in Indian Context...
+  • [0.622] Research on Whole Life-circle Dynamic Supervision of Hazardous Chemicals Based on Block Chain...
+  • [0.608] Analysis on the Digital Transformation Path of Small and Medium Potato Processing Enterprises under ...
+  • [0.677] Towards a Commercial Pipeline for Field Crop Identification...
+  • [0.728] A systematic review of traceability issues in beef supply chain management...
+
+
+TOPIC 3 (306 papers, 4.7%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. energy                         (score: 0.1892)
+   2. power                          (score: 0.1424)
+   3. grid                           (score: 0.0890)
+   4. electricity                    (score: 0.0492)
+   5. smart grid                     (score: 0.0457)
+   6. trading                        (score: 0.0396)
+   7. carbon                         (score: 0.0360)
+   8. electric                       (score: 0.0338)
+   9. power grid                     (score: 0.0335)
+  10. renewable                      (score: 0.0307)
+
+Representative Papers:
+  • [0.538] Research on Transmission Relationship of Grid Green Development Assessment Indicators Based on Impro...
+  • [0.563] Energy Internet: A Novel Green Roadmap for Meeting the Global Energy Demand...
+  • [0.605] The Transition Toward Merging Big Data Analytics, IoT, and Artificial Intelligence with Blockchain i...
+  • [0.622] Solar PV Energy Trading Market Blockchain-based: Agent-Models Community...
+  • [0.656] ABDP: Accurate Billing on Differentially Private Data Reporting for Smart Grids...
+
+
+TOPIC 4 (125 papers, 1.9%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. bitcoin                        (score: 0.1279)
+   2. cryptocurrency                 (score: 0.0817)
+   3. ethereum                       (score: 0.0701)
+   4. transactions                   (score: 0.0692)
+   5. transaction                    (score: 0.0673)
+   6. cryptocurrencies               (score: 0.0581)
+   7. fraud                          (score: 0.0547)
+   8. graph                          (score: 0.0511)
+   9. financial                      (score: 0.0506)
+  10. price                          (score: 0.0391)
+
+Representative Papers:
+  • [0.129] Modeling Supply Chain Firms’ Stock Prices in the Fertilizer Industry through Innovative Cryptocurren...
+  • [0.133] Big Data Analysis of Cryptocurrency Exchange Rate Changes Dynamics...
+  • [0.132] An Optimal Least Square Support Vector Machine Based Earnings Prediction of Blockchain Financial Pro...
+  • [0.132] Application of LSTM in Quantitative Trading with Big Data...
+  • [0.134] The forecast on the customers of the member point platform built on the blockchain technology by ARI...
+
+
+TOPIC 5 (112 papers, 1.7%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. vehicles                       (score: 0.1447)
+   2. vehicle                        (score: 0.1145)
+   3. vehicular                      (score: 0.0836)
+   4. location                       (score: 0.0637)
+   5. internet vehicles              (score: 0.0589)
+   6. transportation                 (score: 0.0469)
+   7. scheme                         (score: 0.0438)
+   8. traffic                        (score: 0.0420)
+   9. intelligent transportation     (score: 0.0402)
+  10. road                           (score: 0.0321)
+
+Representative Papers:
+  • [0.033] A De-swinging Scheme in Location Privacy Protection via Smart Contract...
+  • [0.133] Distributed Data Management Ecosystem for Intelligent Transportation Systems using Blockchain Techno...
+  • [0.153] Towards blockchain-based intelligent transportation systems...
+  • [0.118] Blockchain Privacy-Preservation in Intelligent Transportation Systems...
+  • [0.202] Development of parking space certificate management system based on blockchain approach...
+
+
+TOPIC 6 (86 papers, 1.3%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. cities                         (score: 0.1651)
+   2. city                           (score: 0.1542)
+   3. smart city                     (score: 0.1402)
+   4. smart cities                   (score: 0.1374)
+   5. urban                          (score: 0.1300)
+   6. transportation                 (score: 0.0523)
+   7. mobility                       (score: 0.0374)
+   8. sustainable                    (score: 0.0366)
+   9. digital twins                  (score: 0.0326)
+  10. twins                          (score: 0.0322)
+
+Representative Papers:
+  • [0.198] Internet of things in Optimizing Emergency logistics of Wildfire: A Review and Application Perspecti...
+  • [0.106] Smart Transportation: An Overview of Technologies and Applications...
+  • [0.094] The Future of Smart Roads: Technology, Challenges and Potential...
+  • [0.238] UAV-to-UAV Communication in Sustainable Smart Cities: Free Space Path Loss Analysis for Urban Develo...
+  • [0.112] A Blockchain-Based Architecture and Framework for Cybersecure Smart Cities...
+
+
+TOPIC 7 (69 papers, 1.1%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. construction                   (score: 0.1888)
+   2. project                        (score: 0.0952)
+   3. bim                            (score: 0.0833)
+   4. engineering                    (score: 0.0488)
+   5. projects                       (score: 0.0402)
+   6. reality                        (score: 0.0312)
+   7. modeling                       (score: 0.0307)
+   8. life cycle                     (score: 0.0299)
+   9. cycle                          (score: 0.0293)
+  10. digital twin                   (score: 0.0292)
+
+Representative Papers:
+  • [0.085] The Effect of Virtual Reality and Augmented Reality on Managing Projects...
+  • [0.071] Emerging technologies and principle-based project management: a systematic literature review and res...
+  • [0.172] Blockchain technology: Is it hype or real in the construction industry?...
+  • [0.080] Research on the Application of Blockchain and Big Data Multimedia Visualization Technology in the Bi...
+  • [0.104] Asset Management Trends in Diverse Settings Involving Immersive Technology: A Systematic Literature ...
+
+
+TOPIC 8 (45 papers, 0.7%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. contract                       (score: 0.2091)
+   2. vulnerability                  (score: 0.1761)
+   3. vulnerabilities                (score: 0.1522)
+   4. smart contract                 (score: 0.1504)
+   5. code                           (score: 0.1099)
+   6. ethereum                       (score: 0.0616)
+   7. execution                      (score: 0.0513)
+   8. graph                          (score: 0.0511)
+   9. detect                         (score: 0.0511)
+  10. static                         (score: 0.0498)
+
+Representative Papers:
+  • [0.172] A Novel Smart Contract Vulnerability Detection Method Based on Information Graph and Ensemble Learni...
+  • [0.217] Protecting DeFi Platforms against Non-Price Flash Loan Attacks...
+  • [0.087] Detecting Malware Using Graph Embedding and DNN...
+  • [0.341] Formal Verification of BNB Smart Contract...
+  • [0.018] The Instruction Separation Framework against Man-At-The-End Attacks: Protect What is Mattered On-the...
+
+
+TOPIC 9 (39 papers, 0.6%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. metaverse                      (score: 0.5711)
+   2. immersive                      (score: 0.0681)
+   3. fashion                        (score: 0.0497)
+   4. reality                        (score: 0.0470)
+   5. semantic                       (score: 0.0469)
+   6. identity                       (score: 0.0369)
+   7. experiences                    (score: 0.0365)
+   8. 3d                             (score: 0.0335)
+   9. economy                        (score: 0.0299)
+  10. identities                     (score: 0.0239)
+
+Representative Papers:
+  • [0.104] Beauty Industry's Strategic Response to Metaverse Evolution: Focused on Generation MZ...
+  • [0.253] Luxury fashion brands in metaverse retailing – a review of literature and practice...
+  • [0.341] Challenges and Opportunities of Integrating Non-Fungible Tokens (NFTs) and Self-Sovereign AI (SSAI) ...
+  • [0.477] Machine Vision Algorithms, Sensory Data Mining Techniques, and Geospatial Mapping Tools in the Block...
+  • [0.518] Transforming Supply Chain Traceability with Big Data Analytics and Metaverse Technology: Opportuniti...
+
+
+TOPIC 10 (35 papers, 0.5%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. travel                         (score: 0.1402)
+   2. cultural                       (score: 0.0634)
+   3. customer                       (score: 0.0603)
+   4. experiences                    (score: 0.0478)
+   5. marketing                      (score: 0.0420)
+   6. sustainable                    (score: 0.0358)
+   7. technological                  (score: 0.0351)
+   8. trends                         (score: 0.0346)
+   9. sustainability                 (score: 0.0343)
+  10. experience                     (score: 0.0342)
+
+Representative Papers:
+  • [0.038] New Technologies in Casino Marketing...
+  • [0.666] Control, use and ownership of big data: A reciprocal view of customer big data value in the hospital...
+  • [0.832] A Study on the Spatial Distribution of Tourist Attractions above 3A Level in Hangzhou Based on POI E...
+  • [0.904] Utilizing Big Data for Improved Targeting and Personalization for Digital Marketing Purposes in the ...
+  • [0.918] Smart Ticketing for Modern Travel: An Optimized E-Ticketing System with QR Code Features...
+
+
+TOPIC 11 (32 papers, 0.5%)
+--------------------------------------------------------------------------------
+
+Top Keywords:
+   1. uav                            (score: 0.1722)
+   2. drones                         (score: 0.1569)
+   3. data sharing                   (score: 0.0485)
+   4. scheme                         (score: 0.0446)
+   5. air                            (score: 0.0425)
+   6. attacks                        (score: 0.0324)
+   7. vehicles                       (score: 0.0287)
+   8. enabled                        (score: 0.0282)
+   9. 5g                             (score: 0.0282)
+  10. privacy protection             (score: 0.0277)
+
+Representative Papers:
+  • [0.490] Real-Time Index Authentication for Event-Oriented Surveillance Video Query using Blockchain...
+  • [0.572] Efficient Face Recognition via Multi-UAV-Edge Collaboration in UAV Delivery Service...
+  • [1.000] An Enhanced Certificateless Blockchain-Assisted Authentication and Key Agreement Protocol for Intern...
+  • [1.000] Blockchain-Assisted Distributed and Lightweight Authentication Service for Industrial Unmanned Aeria...
+  • [1.000] Blockchain-Based Key Management for Heterogeneous Flying Ad Hoc Network...
+
